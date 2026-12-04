@@ -1,0 +1,85 @@
+
+:root {
+  --paper: #fbfaf7;
+  --ink: #1d1d1b;
+  --ink-2: #4a4a46;
+  --ink-3: #7a7a74;
+  --rule: #d8d5cd;
+  --rule-2: #b9b5aa;
+  --accent: #8a3324;
+  --measure: 34rem;
+}
+* { box-sizing: border-box; }
+html { font-size: 17px; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: "Noto Serif CJK SC", "Source Han Serif SC", "Songti SC",
+               "SimSun", "Georgia", serif;
+  line-height: 1.9;
+  letter-spacing: .01em;
+}
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; text-underline-offset: .2em; }
+.wrap { max-width: var(--measure); margin: 0 auto; padding: 0 1.25rem; }
+header.site {
+  border-bottom: 1px solid var(--rule);
+  padding: 1.1rem 0 .9rem;
+  margin-bottom: 2.4rem;
+}
+header.site .wrap { display: flex; align-items: baseline; gap: 1rem; }
+header.site .brand { font-size: 1.05rem; letter-spacing: .08em; color: var(--ink); }
+header.site nav { margin-left: auto; font-size: .85rem; color: var(--ink-3); }
+header.site nav a { color: var(--ink-3); margin-left: 1rem; }
+h1 { font-size: 1.55rem; line-height: 1.45; margin: 0 0 .6rem; font-weight: 600; }
+h2 { font-size: 1.12rem; margin: 2.6rem 0 .9rem; padding-top: 1.4rem;
+     border-top: 1px solid var(--rule); font-weight: 600; }
+h3 { font-size: 1rem; margin: 1.8rem 0 .6rem; font-weight: 600; color: var(--ink-2); }
+p { margin: 0 0 1.05rem; }
+p.lead { color: var(--ink-2); }
+blockquote {
+  margin: 1.3rem 0; padding: .1rem 0 .1rem 1.1rem;
+  border-left: 2px solid var(--rule-2); color: var(--ink-2);
+}
+blockquote p { margin: 0 0 .5rem; }
+ul, ol { margin: 0 0 1.05rem 1.3rem; padding: 0; }
+li { margin: .3rem 0; }
+table { border-collapse: collapse; width: 100%; margin: 1.4rem 0; font-size: .9rem; }
+th, td { border-bottom: 1px solid var(--rule); padding: .62rem .55rem; text-align: left;
+         vertical-align: top; }
+th { font-weight: 600; border-bottom: 1px solid var(--rule-2); color: var(--ink-2);
+     font-size: .82rem; letter-spacing: .04em; }
+td { color: var(--ink-2); }
+code { font-family: "Noto Sans Mono CJK SC", ui-monospace, monospace; font-size: .86em;
+       padding: 0 .12em; color: var(--ink-2); }
+hr { border: 0; border-top: 1px solid var(--rule); margin: 2.4rem 0; }
+.small { font-size: .82rem; color: var(--ink-3); }
+.center { text-align: center; }
+
+/* 目录 */
+.toc h2 { border-top: 0; padding-top: 0; margin-top: 2rem;
+          font-size: .82rem; letter-spacing: .12em; color: var(--ink-3); font-weight: 400; }
+.toc ol { list-style: none; margin: 0; padding: 0; }
+.toc li { border-bottom: 1px solid var(--rule); padding: .62rem 0;
+          display: flex; gap: .9rem; align-items: baseline; }
+.toc li a { color: var(--ink); }
+.toc li .no { color: var(--ink-3); font-size: .8rem; min-width: 3.4rem;
+              font-variant-numeric: tabular-nums; }
+.toc li .t { flex: 1; }
+
+/* 篇目页 */
+.piece .codex { font-size: .8rem; letter-spacing: .12em; color: var(--ink-3);
+                margin-bottom: .5rem; }
+.piece h1 { margin-bottom: 1.6rem; }
+.piece h2 { margin-top: 2.4rem; }
+.piece .verse p { text-indent: 1.6em; }
+.piece .verse p:last-child { margin-bottom: 1.6rem; }
+.piece .notes p { font-size: .9rem; color: var(--ink-2); }
+.piece .notes p { text-indent: 0; }
+nav.pager { margin: 3rem 0 1rem; padding-top: 1.2rem; border-top: 1px solid var(--rule);
+            display: flex; justify-content: space-between; font-size: .88rem; }
+nav.pager a { color: var(--ink-3); }
+footer.site { border-top: 1px solid var(--rule); margin-top: 3rem; padding: 1.2rem 0 2rem;
+              font-size: .8rem; color: var(--ink-3); }
+footer.site .wrap { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
