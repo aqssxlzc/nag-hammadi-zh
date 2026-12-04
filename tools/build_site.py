@@ -145,6 +145,9 @@ def fix_links(html_text: str) -> str:
         "../term-index.md": "term-index.html",
         "variants-and-fragments.md": "variants.html",
         "../variants-and-fragments.md": "variants.html",
+        "docs/guide.md": "guide.html",
+        "docs/term-index.md": "term-index.html",
+        "docs/variants-and-fragments.md": "variants.html",
     }
     for md, web in site_pages.items():
         html_text = html_text.replace(f'href="{md}"', f'href="{web}"')
