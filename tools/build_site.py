@@ -130,6 +130,29 @@ footer.site .wrap { display: flex; justify-content: space-between; gap: 1rem; fl
 """
 
 
+
+REPO = "https://github.com/aqssxlzc/nag-hammadi-zh/blob/master"
+
+
+def fix_links(html_text: str) -> str:
+    """把文档里的 .md 相对链接转成站点链接；无对应页面的转 GitHub。"""
+    site_pages = {
+        "glossary.md": "glossary.html",
+        "../glossary.md": "glossary.html",
+        "guide.md": "guide.html",
+        "../guide.md": "guide.html",
+        "term-index.md": "term-index.html",
+        "../term-index.md": "term-index.html",
+        "variants-and-fragments.md": "variants.html",
+        "../variants-and-fragments.md": "variants.html",
+    }
+    for md, web in site_pages.items():
+        html_text = html_text.replace(f'href="{md}"', f'href="{web}"')
+    for md in ["guide-history.md", "guide-deep-read.md", "guide-scholarship.md"]:
+        html_text = html_text.replace(f'href="../{md}"', f'href="{REPO}/docs/{md}"')
+        html_text = html_text.replace(f'href="{md}"', f'href="{REPO}/docs/{md}"')
+    return html_text
+
 def md_to_html(text: str) -> str:
     return markdown.markdown(text, extensions=MD_EXT)
 
@@ -240,7 +263,7 @@ def build():
     g = DOCS / "guide.md"
     if g.exists():
         txt = re.sub(r"^#\s*.+?$", "", g.read_text(encoding="utf-8"), count=1, flags=re.M)
-        (SITE / "guide.html").write_text(page(f"导读 · {TITLE}", md_to_html(txt)), encoding="utf-8")
+        (SITE / "guide.html").write_text(page(f"导读 · {TITLE}", fix_links(md_to_html(txt))), encoding="utf-8")
 
     # —— 每篇 ——
     for i, pc in enumerate(pieces):
@@ -278,7 +301,7 @@ def build():
     ]:
         if src.exists():
             txt = re.sub(r"^#\s*.+?$", "", src.read_text(encoding="utf-8"), count=1, flags=re.M)
-            (SITE / dst).write_text(page(f"{title} · {TITLE}", md_to_html(txt)), encoding="utf-8")
+            (SITE / dst).write_text(page(f"{title} · {TITLE}", fix_links(md_to_html(txt))), encoding="utf-8")
 
     return len(pieces)
 

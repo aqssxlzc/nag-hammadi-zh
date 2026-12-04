@@ -518,4 +518,13 @@
 
 ---
 
-*本导读为《拿戈玛第文库》中译本的项目文档。译文见 `zh/`，体例见 `BRIEF.md`，译名表见 `glossary.md`。传承史的完整证据与文献见 `docs/guide-history.md`；文本深读见 `docs/guide-deep-read.md`；学术争议留档于 `docs/guide-scholarship.md`。*
+*本导读为《拿戈玛第文库》中译本的项目文档。*
+
+## 相关文档
+
+- [统一译名表](../glossary.md) — 术语的硬约束，每条附原文与说明
+- [术语与篇目索引](term-index.md) — 术语 ↔ 篇目的双向统计
+- [重复版本与残片说明](variants-and-fragments.md) — 九项未单独成篇者的处理
+- [传承史](guide-history.md) — 本导读第二节的完整证据与文献
+- [文本深读](guide-deep-read.md) — 第一节五个洞见的完整十则
+- [学术争议](guide-scholarship.md) — 范畴之争的详细材料（未并入正文）
