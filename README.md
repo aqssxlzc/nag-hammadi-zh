@@ -2,6 +2,9 @@
 
 Nag Hammadi Library 科普特语文献的完整汉译项目。经文语体，逐篇直译，附题解与注释。
 
+**在线阅读**：<https://aqssxlzc.github.io/nag-hammadi-zh/>
+**电子书（EPUB）**：<https://github.com/aqssxlzc/nag-hammadi-zh/releases/latest>
+
 ## 这是什么
 
 1945 年，上埃及拿戈玛第附近的农民在陶罐里发现了十三册科普特语抄本，共 52 篇论文（含重复版本）。这些文本大多成书于二至四世纪，属诺斯替派、瓦伦廷派、塞特派等被正统教会判为异端的传统，其中包括最广为人知的《多马福音》《真理福音》《约翰密传》《腓力福音》。
