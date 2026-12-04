@@ -129,3 +129,21 @@ python -I tools/qa.py zh
 ## 与已有中译的关系
 
 本项目为独立翻译，从科普特语底本直接译出，不依据任何英译本或既有中译本。读者若需与英译对读，建议使用 Robinson 编 *The Nag Hammadi Library in English* 或 Meyer 编 *The Nag Hammadi Scriptures*；本项目不复制、不摘录这些译本。
+
+## 静态站与 EPUB
+
+- **EPUB**：`python -I -X utf8 tools/build_epub.py` → `dist/nag-hammadi-zh.epub`
+- **静态站**：`python -I -X utf8 tools/build_site.py` → `site/`
+  本站按《联邦党人文集》体例编排：连续编号（第 1–50 篇）、分卷目录、
+  每篇独立页面、页脚前后导航。
+
+线上站：<https://aqssxlzc.github.io/nag-hammadi-zh/>
+
+更新站点后发布：
+
+```bash
+python -I -X utf8 tools/build_site.py
+git add site/ && git commit -m "rebuild site"
+git push origin master
+git subtree push --prefix site origin gh-pages
+```
