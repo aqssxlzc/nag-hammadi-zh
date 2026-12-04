@@ -22,7 +22,7 @@ Usage:
 import json
 import re
 import sys
-from collections import Counter, defaultdict
+from collections import Counter
 from difflib import SequenceMatcher
 from pathlib import Path
 
@@ -338,19 +338,18 @@ def find_moved(block, other, other_pos, min_words=6):
 
 
 def zh_index(path):
+    """Map the translation's own paragraph markers [page.line] to text.
+
+    Paragraphs in zh/NHC-II-6.md are single lines; following non-marker lines
+    are commentary/footnotes and are ignored.  Marker accuracy is checked in
+    the report, not assumed here.
+    """
     paras = []
-    cur = None
     for line in path.read_text(encoding="utf-8").splitlines():
         m = re.match(r"^\[(\d+)\.(\d+)\]\s*(.*)$", line)
         if m:
-            if cur:
-                paras.append(cur)
-            cur = {"page": int(m.group(1)), "line": int(m.group(2)),
-                   "text": m.group(3).strip()}
-        elif cur and line.strip():
-            cur["text"] += line.strip()
-    if cur:
-        paras.append(cur)
+            paras.append({"page": int(m.group(1)), "line": int(m.group(2)),
+                          "text": m.group(3).strip()})
     return paras
 
 
