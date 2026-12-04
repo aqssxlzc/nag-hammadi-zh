@@ -1,0 +1,15 @@
+# ( codex XIII ) On the Origin of the World
+# NHC XIII, ord 59  —  论世界的起源（XIII 节选）
+# 底本：Marcion (Milan Konvicka), NagHammadi.msql, GPL v2
+# 标记：[page:line] 为抄本页码/行；'/' 为行末；'-' 为跨行连写；'?' 为存疑字母；'[...]' 为校补；'<...>' 为缩写。
+
+[50:25] [E]PIDH OUON NIM \NNOUTE \MPKOSMOS OU[W]
+[50:26] [\R]R?WME SEjW \MMOS jE M\NLAAU sOOP) h[A]
+[50:27] T?hH \MPXAOS ANOK \NDE tNA\RAPODIKNUE
+[50:28] [j]E AU\RPLANA THROU ENSESOOUN <16&vacat$>16
+[50:29] A?N \NTSUSTOSIS \MPXAOS M\N TEfNOUNE TA
+[50:30] EIDE TE T/APODICIS EsjE S\RSUMFWNEI M?[\N]
+[50:31] [\RR]WME THROU ETBE PXAOS jE O?[U]K?AKE PE
+[50:32] OUEBOL DE PE h\N OUhAI+B?[ES AUMOUTE EROf]
+[50:33] jE KAKE Q[3h]3AI+BES DE O[UEI EBOL TE hN OUER]
+[50:34] [TO]N EfsOOP: [4h]4jIN P?[sORP:

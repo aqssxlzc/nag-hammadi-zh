@@ -1,0 +1,12 @@
+# 原始转储与解析中间产物
+src/*.sql
+src/out/
+
+# 站点构建
+.vitepress/cache/
+.vitepress/dist/
+node_modules/
+
+# 系统
+.DS_Store
+Thumbs.db

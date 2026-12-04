@@ -1,0 +1,65 @@
+# ( codex XII ) fragments
+# NHC XII, ord 57  —  残片（XII）
+# 底本：Marcion (Milan Konvicka), NagHammadi.msql, GPL v2
+# 标记：[page:line] 为抄本页码/行；'/' 为行末；'-' 为跨行连写；'?' 为存疑字母；'[...]' 为校补；'<...>' 为缩写。
+
+[1:6] [11A]1 [             ].[
+[1:7] [11A]1 [              ]EU?[
+[1:8] [11A]1 [              ]\M.[
+[1:9] [11A]1 [              ]N.[..]HRE E.[
+[1:10] [11A]1 [             ]\MMON \NQE ETEs-
+[1:11] [11A]1 [sE          N]ENERHU ALLA
+[1:12] [11A]1 [            O]UMHHsE EjI
+[1:13] [11A]1 [           ]N sAUSEjE KAKWS
+[1:14] [11A]1 [         ]W<Nh> E<TM>\NTBOO-
+[1:15] [11A]1 [NE         ]OUh EB?OL \Nt<MNT>
+[1:16] [11A]1 [         \R h]W?B ENPEQOOU E#27
+[1:17] [11A]1 [           ]ENAGAQON: \NSE
+[1:18] [11A]1 [         \Rh]WB ENETE NOUOU
+[1:19] [11A]1 [          ]N?<sM>MOEI OUN h\E
+[1:20] [11A]1 [          ]\R hWB ENETE NOU-
+[1:21] [11A]1 [OU        ]\NhENhBHUE EN.[
+[1:22] [11A]1 [      ANO]N hWWN EN\R hW?[B
+[1:23] [11A]1 [       hBH]UE \NNE<TM>MA?[U
+[1:24] [11A]1 [    hENhB]HUE EUhOOU?[
+[1:25] [11A]1 [        ]EU PE<TN>NAE[
+[1:26] [11A]1 [       N]EhBHU[12E]12 ETE?[
+[1:27] [11A]1 [        ]N?I PETN[
+[1:28] [11A]1 [     OUO]N NIM?[
+[1:29] [11A]1 [        ]QOS[
+[2:6] [ &`9+-$   ].[
+[2:7] [ &`7+-$ ].OU[
+[2:8] [.]R?E?[..]g?H \Nf[
+[2:9] EEIj?W? G?AR \MP?[
+[2:10] SOOUNE \MPN[OUTE
+[2:11] ME t PEUOUO?[
+[2:12] PLANH: ALLA[
+[2:13] SE\MPsA \MPM[
+[2:14] hOUN EPNOUTE E?[
+[2:15] AUW HDH AUMO[
+[2:16] <TM><NT>ATSOOU[NE
+[2:17] RETDIKAIOSUN[H
+[2:18] MOS NEU\MP[sA
+[2:19] \NgI NAEI: \NTOf?[
+[2:20] EI PAEIWT ETE \NS[
+[2:21] N?EY EN \NEIWT E[
+[2:22] [.]E? tMEEUE jE P.[
+[2:23] [...]E PEEI \NTAtN[
+[2:24] [....].tt ON \MP.[
+[2:25] [....]E?UKW EBOL h.[
+[2:26] [.....].jOOf \NgI?[
+[2:27] [....\M]MOf \NgI P[
+[2:28] [ &`8+-$  ]NES?[
+[2:29] [ &`8+-$  ]E?Af[
+[3:24]                 ].[
+[3:25]                 ]O?P[
+[3:26]                 ]AI N?[
+[3:27]              ]\MMOS[
+[3:28]               ]j?POf N?[
+[3:29]             M]EEUE jE[
+[4:24] [12a]1                  ].[
+[4:25] [12a]1                  ]TE[
+[4:26] [12a]1                  ]FIL[OSOFOS
+[4:27] [12a]1                  ]MEUs\R[
+[4:28] [12a]1                FI]LOSOFO?S?[
+[4:29] [12a]1                  ]KOSMOS #263

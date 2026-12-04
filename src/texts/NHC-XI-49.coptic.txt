@@ -1,0 +1,43 @@
+# ( codex XI ) 2c. On the Baptism B
+# NHC XI, ord 49  —  论洗礼 B
+# 底本：Marcion (Milan Konvicka), NagHammadi.msql, GPL v2
+# 标记：[page:line] 为抄本页码/行；'/' 为行末；'-' 为跨行连写；'?' 为存疑字母；'[...]' 为校补；'<...>' 为缩写。
+
+[42:9] &(Lines 1-9 lacking)$
+[42:10] [.....ABAL h\M P]KO?[S]M?[O]S? A
+[42:11] [hOUN APIORDAN]H?S AUW? ABAL
+[42:12] [<hN> T<MNT>BLL]E? \M?PKOSMOS A
+[42:13] [hOUN APNEU] \M?P?NOUTE ABAL
+[42:14] [<hM> PSARKIKON] AhOUN A?PPNEU?
+[42:15] [MATIKON ABA]L? <hN> FU[SI]KON
+[42:16] [AhOUN AT]<M?N>TAGGEL?O?[S] A?BAL
+[42:17] [<hM> PISWW]NT AhOUN A?[PI]P?LH
+[42:18] [RWMA ABA]L <hN> PKOSM[OS] A?
+[42:19] [hOUN APAI]W?N ABAL <50h[N>50] \N
+[42:20] [\R<hM>hEL] A?[hOU]N AU<MNT?>[s]H?R?E
+[42:21] [ABAL h]\N? h?\N?gLAL<LM> A[hOU]N?
+[42:22] [ANEUER]H?U ABAL <hM> [PjAEIE]
+[42:23] [AhOUN A]<P?N>tME ABA?[L <hM> PW]
+[42:24] [<Rs> Ah]O?U?N? AT<hM>[ME ABAL <hN>]
+[42:25] [...].[.]L? AhOUN AU.[
+[42:26] [ &`6+-$]A?UW \N<TN>[
+[42:27] [ &`6+-$]A?hOUN? [A]N?[
+[42:28] [..TEEI] T?E Q[E] \N?TAU\N<TN?> [ABAL <hN>]
+[42:29] [\NSWMA \NSP]E?RMATIKO[N AhOUN]
+[42:30] [A<hN>SW]M?[A] A?UMORFH \N?T?E?LE[IA \N]
+[42:31] [hHTOU A]EID?UNE \MMEN \N?TUP?I
+[42:32] [KWS \MPS]EPE PEEI \NTAPEXR?H
+[42:33] [STOS S?W]T?E \MMAN \NhH<Tf> <hN> T
+[42:34] [KOINWNI]A \MPEfPNEUMA AU
+[42:35] [W \NTAfEI]NE \MMAN ABAL E<TN>
+[42:36] [hH <Tf> AU]W? <jM> PINEU \NYUXH
+[42:37] [NA\R <hN>P]NEUMA \NTELEION
+[42:38] [ERENET]A?UTEEITOU gE NEN
+[42:39] [<hN> PsAR]P? \NBAPTISMA EU
+[43:13] &(Lines 1-13 lacking)$
+[43:14] [ &`15+-$        ].[..].[
+[43:15] [ &`6+-$].[..AhO]R?A?TON \N[
+[43:16] [..ETE P]W?f? PE EPEIDH?[
+[43:17] [ &`6+-$]PE \NAN?[.].[
+[43:18] [...s]EjE A<hN?>.[
+[43:19] [....]O?S#26[

@@ -1,0 +1,28 @@
+# ( codex XI ) 2a. On the Anointing
+# NHC XI, ord 47  —  论膏抹
+# 底本：Marcion (Milan Konvicka), NagHammadi.msql, GPL v2
+# 标记：[page:line] 为抄本页码/行；'/' 为行末；'-' 为跨行连写；'?' 为存疑字母；'[...]' 为校补；'<...>' 为缩写。
+
+[40:7] &(Lines 1-7 lacking)$
+[40:8] [ &`11+-$    ]R?E?.[
+[40:9] [ &`10+-$   ]h? KAT?[A
+[40:10] [ &`10+-$   ]P?TUPOS \M?[
+[40:11] [ &`7+-$ ]NEU ARAf SsE? [A]-
+[40:12] [RAK] t?N[O]U? A<TN>NAU \MPEKsH?-
+[40:13] [RE <50IH]S>50 PEXRHSTOS <Nf>[T]W<hS>
+[40:14] [\MM]A?N jEKASE ENAsg?\N
+[40:15] [gA]M? \NKATA?P?ATEI \NTP?[E] \N?\N-
+[40:16] [hAf] A?UW? [\N\NA]P?E? \N\NO?[U]O?OhE
+[40:17] M?\N? TgAM? [THR]\S? \MPDIA?BO?L?OS
+[40:18] j?E \N?T?A?f? [PP]O?IMHN \N?[P]SPE
+[40:19] [R]M?A[T]OS [A]B?[A]L? hITOO<Tf> [\NT]A?h\N?
+[40:20] [SOU]W?W?NK AU?W <TN>t [EAU] N?EK
+[40:21] [PE]A?U? NEK PIWT <hM> P?[sHRE P]
+[40:22] [IWT] h?[\M] PsHRE P?I?W?[T <hN> T]
+[40:23] [EKKL]H?SIA ETOUA?A?f? M?[\N \N]
+[40:24] [AGGE]L?OS ETOUAAf jI[N t]
+[40:25] [NOU] \f?sOOP s?A A?[NHhE]
+[40:26] [\N]T?[AI]WNIA \NN?[AI]W?N? [sA]
+[40:27] NI[AN]HhE s]12A NIAIW?[N] \N?
+[40:28] AT[\NR]ETOU \NTE NIAIWN hA
+[40:29] MHN?#26

@@ -1,0 +1,44 @@
+# ( codex XI ) 2b. On the Baptism A
+# NHC XI, ord 48  —  论洗礼 A
+# 底本：Marcion (Milan Konvicka), NagHammadi.msql, GPL v2
+# 标记：[page:line] 为抄本页码/行；'/' 为行末；'-' 为跨行连写；'?' 为存疑字母；'[...]' 为校补；'<...>' 为缩写。
+
+[40:30] P?[EEI] P?E PPLHRWMA \MPKE
+[40:31] FAL?A?ION \NTGNWSIS PEEI
+[40:32] \NT?[A]hOUAN<hf> NEN ABAL hI
+[40:33] <TN?> <P?N>jAEIS <IHS> PEXRHSTOS
+[40:34] PIMONOGENHS NEEI NE \N
+[40:35] BEBAION AUW \NANAGKAI
+[40:36] ON jEKASE ENAMAhE \Nh
+[40:37] RHI+ \NhHTOU NEEI \NDE NE
+[40:38] NAPsAA<RP> \NBAPTISMA
+[41:9] &(Lines 1-9 lacking)$
+[41:10] PT?[.].. M[      PsARP \N]
+[41:11] BAPTISMA [PEEI PE PKWE A]
+[41:12] BAL \N\NNABI?[          \N]
+[41:13] [2T]2AhjOOS j?E? [
+[41:14] \MMW?<TN> AP?[        NE]
+[41:15] <TN>[N]ABI PIA?[        sO]
+[41:16] OP? <50[N]>50TU?POS \MP?[
+[41:17] GO[S] \N?PEXRHSTO?[S ETE PEEI]
+[41:18] P?E? P?s?Ws \N\N?[     \NhRH]
+[41:19] I+? \Nh?HT\f \MP[
+[41:20] F [...] \NGAR \N<IH?[S> .]E?[
+[41:21] .[..] P?sA<RP> g?E? \N?B[APTIS]
+[41:22] [MA PEE]I PE PKWE? [ABAL \NN]
+[41:23] [NABI] S?E?I?N?E \MM[AN ABAL <hN>]
+[41:24] [NE<TM>M]E?U ABAL h?I?[TOO<Tf>]
+[41:25] [AhO]U?N ANAUNEM? [ETE PEEI]
+[41:26] [PE Ah]O?UN AT<MN>[TATTEKO]
+[41:27] [ETE PE]E?I? [P]E? PIO[RDANHS]
+[41:28] [ALL]A? PITOPO?[S] PE? [PH \NTE]
+[41:29] [P]K?[O]S?MOS \NTA?[U<TN>NAU]
+[41:30] gE? \M?MAN ABA[L] h?[\M PKOS]
+[41:31] MOS A?hOUN APAIW[N QER]
+[41:32] MHNIA GAR \NI+Wh[ANNHS]
+[41:33] PE PAIWN QERM[HNIA \N]
+[41:34] DE \MPH ETE PIORD?[ANHS PE]
+[41:35] {2#26}2PE TKATABASIS ETE? [PANABAS]
+[41:36] {2#26}2MOS PE ETE PEEI? [PE <PN>EI]
+[41:37] {2#26}2ABAL <hM> PKOSMO?[S AhOUN]
+[41:38] {2#26}2APAIWN #26

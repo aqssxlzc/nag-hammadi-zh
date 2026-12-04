@@ -1,0 +1,592 @@
+[
+ {
+  "id": 101,
+  "codex": "I",
+  "ord": 1,
+  "en": "( codex I ) The Prayer of the Apostle Paul",
+  "zh": "使徒保罗的祈祷",
+  "rows": 46,
+  "file": "NHC-I-1.coptic.txt",
+  "chars": 1590
+ },
+ {
+  "id": 102,
+  "codex": "I",
+  "ord": 2,
+  "en": "( codex I ) The Apocryphon of James",
+  "zh": "雅各密传",
+  "rows": 612,
+  "file": "NHC-I-2.coptic.txt",
+  "chars": 16343
+ },
+ {
+  "id": 103,
+  "codex": "I",
+  "ord": 3,
+  "en": "( codex I ) The Gospel of Truth",
+  "zh": "真理福音",
+  "rows": 998,
+  "file": "NHC-I-3.coptic.txt",
+  "chars": 24838
+ },
+ {
+  "id": 104,
+  "codex": "I",
+  "ord": 4,
+  "en": "( codex I ) The Treatise on the Resurrection",
+  "zh": "论复活",
+  "rows": 264,
+  "file": "NHC-I-4.coptic.txt",
+  "chars": 6095
+ },
+ {
+  "id": 105,
+  "codex": "I",
+  "ord": 5,
+  "en": "( codex I ) The Tripartite Tractate",
+  "zh": "三部训言",
+  "rows": 3243,
+  "file": "NHC-I-5.coptic.txt",
+  "chars": 93441
+ },
+ {
+  "id": 106,
+  "codex": "II",
+  "ord": 6,
+  "en": "( codex II ) The Apocryphon of John",
+  "zh": "约翰密传（II）",
+  "rows": 1108,
+  "file": "NHC-II-6.coptic.txt",
+  "chars": 39085
+ },
+ {
+  "id": 107,
+  "codex": "II",
+  "ord": 7,
+  "en": "( codex II ) The Gospel of Thomas",
+  "zh": "多马福音",
+  "rows": 670,
+  "file": "NHC-II-7.coptic.txt",
+  "chars": 21534
+ },
+ {
+  "id": 108,
+  "codex": "II",
+  "ord": 8,
+  "en": "( codex II ) The Gospel of Philip",
+  "zh": "腓力福音",
+  "rows": 1236,
+  "file": "NHC-II-8.coptic.txt",
+  "chars": 42408
+ },
+ {
+  "id": 109,
+  "codex": "II",
+  "ord": 9,
+  "en": "( codex II ) The Hypostasis of the Archons",
+  "zh": "掌权者的本质",
+  "rows": 384,
+  "file": "NHC-II-9.coptic.txt",
+  "chars": 13635
+ },
+ {
+  "id": 110,
+  "codex": "II",
+  "ord": 10,
+  "en": "( codex II ) On the Origin of the World",
+  "zh": "论世界的起源",
+  "rows": 1033,
+  "file": "NHC-II-10.coptic.txt",
+  "chars": 36453
+ },
+ {
+  "id": 111,
+  "codex": "II",
+  "ord": 11,
+  "en": "( codex II ) The Exegesis on the Soul",
+  "zh": "灵魂诠释",
+  "rows": 359,
+  "file": "NHC-II-11.coptic.txt",
+  "chars": 13126
+ },
+ {
+  "id": 112,
+  "codex": "II",
+  "ord": 12,
+  "en": "( codex II ) The Book of Thomas the Contender",
+  "zh": "多马之争",
+  "rows": 346,
+  "file": "NHC-II-12.coptic.txt",
+  "chars": 15337
+ },
+ {
+  "id": 113,
+  "codex": "III",
+  "ord": 13,
+  "en": "( codex III ) The Apocryphon of John",
+  "zh": "约翰密传（III）",
+  "rows": 840,
+  "file": "NHC-III-13.coptic.txt",
+  "chars": 27129
+ },
+ {
+  "id": 114,
+  "codex": "III",
+  "ord": 14,
+  "en": "( codex III ) The Gospel of the Egyptians",
+  "zh": "埃及人福音",
+  "rows": 643,
+  "file": "NHC-III-14.coptic.txt",
+  "chars": 19779
+ },
+ {
+  "id": 115,
+  "codex": "III",
+  "ord": 15,
+  "en": "( codex III ) Eugnostos the Blessed",
+  "zh": "蒙福的欧格诺斯托斯",
+  "rows": 438,
+  "file": "NHC-III-15.coptic.txt",
+  "chars": 12161
+ },
+ {
+  "id": 116,
+  "codex": "III",
+  "ord": 16,
+  "en": "( codex III ) The Sophia of Jesus Christ",
+  "zh": "耶稣基督的智慧",
+  "rows": 603,
+  "file": "NHC-III-16.coptic.txt",
+  "chars": 16213
+ },
+ {
+  "id": 117,
+  "codex": "III",
+  "ord": 17,
+  "en": "( codex III ) The Dialogue of the Saviour",
+  "zh": "救主的对话",
+  "rows": 659,
+  "file": "NHC-III-17.coptic.txt",
+  "chars": 17947
+ },
+ {
+  "id": 118,
+  "codex": "IV",
+  "ord": 18,
+  "en": "( codex IV ) The Apocryphon of John",
+  "zh": "约翰密传（IV）",
+  "rows": 1204,
+  "file": "NHC-IV-18.coptic.txt",
+  "chars": 38640
+ },
+ {
+  "id": 119,
+  "codex": "IV",
+  "ord": 19,
+  "en": "( codex IV ) The Gospel of the Egyptians",
+  "zh": "埃及人福音（IV）",
+  "rows": 800,
+  "file": "NHC-IV-19.coptic.txt",
+  "chars": 24435
+ },
+ {
+  "id": 120,
+  "codex": "V",
+  "ord": 20,
+  "en": "( codex V ) Eugnostos the Blessed",
+  "zh": "蒙福的欧格诺斯托斯（V）",
+  "rows": 500,
+  "file": "NHC-V-20.coptic.txt",
+  "chars": 15976
+ },
+ {
+  "id": 121,
+  "codex": "V",
+  "ord": 21,
+  "en": "( codex V ) The Apocalypse of Paul",
+  "zh": "保罗启示录",
+  "rows": 189,
+  "file": "NHC-V-21.coptic.txt",
+  "chars": 5437
+ },
+ {
+  "id": 122,
+  "codex": "V",
+  "ord": 22,
+  "en": "( codex V ) The (First) Apocalypse of James",
+  "zh": "雅各启示录（一）",
+  "rows": 560,
+  "file": "NHC-V-22.coptic.txt",
+  "chars": 13705
+ },
+ {
+  "id": 123,
+  "codex": "V",
+  "ord": 23,
+  "en": "( codex V ) The (Second) Apocalypse of James",
+  "zh": "雅各启示录（二）",
+  "rows": 557,
+  "file": "NHC-V-23.coptic.txt",
+  "chars": 13207
+ },
+ {
+  "id": 124,
+  "codex": "V",
+  "ord": 24,
+  "en": "( codex V ) The Apocalypse of Adam",
+  "zh": "亚当启示录",
+  "rows": 626,
+  "file": "NHC-V-24.coptic.txt",
+  "chars": 15760
+ },
+ {
+  "id": 125,
+  "codex": "VI",
+  "ord": 25,
+  "en": "( codex VI ) The Acts of Peter and the Twelve Apostles",
+  "zh": "彼得与十二使徒行传",
+  "rows": 393,
+  "file": "NHC-VI-25.coptic.txt",
+  "chars": 10732
+ },
+ {
+  "id": 126,
+  "codex": "VI",
+  "ord": 26,
+  "en": "( codex VI ) The Thunder, Perfect Mind",
+  "zh": "雷霆，完美的智性",
+  "rows": 309,
+  "file": "NHC-VI-26.coptic.txt",
+  "chars": 8065
+ },
+ {
+  "id": 127,
+  "codex": "VI",
+  "ord": 27,
+  "en": "( codex VI ) Authoritative Teaching",
+  "zh": "权威的教导",
+  "rows": 450,
+  "file": "NHC-VI-27.coptic.txt",
+  "chars": 10903
+ },
+ {
+  "id": 128,
+  "codex": "VI",
+  "ord": 28,
+  "en": "( codex VI ) The Concept of Our Great Power",
+  "zh": "我们大能者的观念",
+  "rows": 419,
+  "file": "NHC-VI-28.coptic.txt",
+  "chars": 9791
+ },
+ {
+  "id": 129,
+  "codex": "VI",
+  "ord": 29,
+  "en": "( codex VI ) Plato, Republic 588A-589B",
+  "zh": "柏拉图《理想国》588A–589B",
+  "rows": 109,
+  "file": "NHC-VI-29.coptic.txt",
+  "chars": 2545
+ },
+ {
+  "id": 130,
+  "codex": "VI",
+  "ord": 30,
+  "en": "( codex VI ) The Discourse on the Eighth and Ninth",
+  "zh": "论第八与第九",
+  "rows": 390,
+  "file": "NHC-VI-30.coptic.txt",
+  "chars": 9563
+ },
+ {
+  "id": 131,
+  "codex": "VI",
+  "ord": 31,
+  "en": "( codex VI ) The Prayer of Thanksgiving",
+  "zh": "感恩祈祷",
+  "rows": 52,
+  "file": "NHC-VI-31.coptic.txt",
+  "chars": 1298
+ },
+ {
+  "id": 132,
+  "codex": "VI",
+  "ord": 32,
+  "en": "( codex VI ) Asclepius 21-29",
+  "zh": "阿斯克勒庇俄斯 21–29",
+  "rows": 506,
+  "file": "NHC-VI-32.coptic.txt",
+  "chars": 13533
+ },
+ {
+  "id": 133,
+  "codex": "VII",
+  "ord": 33,
+  "en": "( codex VII ) The Paraphrase of Shem",
+  "zh": "闪的复述",
+  "rows": 1697,
+  "file": "NHC-VII-33.coptic.txt",
+  "chars": 44926
+ },
+ {
+  "id": 134,
+  "codex": "VII",
+  "ord": 34,
+  "en": "( codex VII ) The Second Treatise of the Great Seth",
+  "zh": "伟大的塞特第二篇论文",
+  "rows": 746,
+  "file": "NHC-VII-34.coptic.txt",
+  "chars": 18766
+ },
+ {
+  "id": 135,
+  "codex": "VII",
+  "ord": 35,
+  "en": "( codex VII ) The Apocalypse of Peter",
+  "zh": "彼得启示录",
+  "rows": 466,
+  "file": "NHC-VII-35.coptic.txt",
+  "chars": 11296
+ },
+ {
+  "id": 136,
+  "codex": "VII",
+  "ord": 36,
+  "en": "( codex VII ) The Teachings of Silvanus",
+  "zh": "西尔瓦努斯的教导",
+  "rows": 1163,
+  "file": "NHC-VII-36.coptic.txt",
+  "chars": 29988
+ },
+ {
+  "id": 137,
+  "codex": "VII",
+  "ord": 37,
+  "en": "( codex VII ) The Three Steles of Seth",
+  "zh": "塞特的三根石柱",
+  "rows": 326,
+  "file": "NHC-VII-37.coptic.txt",
+  "chars": 8677
+ },
+ {
+  "id": 138,
+  "codex": "VIII",
+  "ord": 38,
+  "en": "( codex VIII ) Zostrianos",
+  "zh": "佐斯特里亚诺斯",
+  "rows": 3241,
+  "file": "NHC-VIII-38.coptic.txt",
+  "chars": 77462
+ },
+ {
+  "id": 139,
+  "codex": "VIII",
+  "ord": 39,
+  "en": "( codex VIII ) The Letter of Peter to Philip",
+  "zh": "彼得致腓力书信",
+  "rows": 238,
+  "file": "NHC-VIII-39.coptic.txt",
+  "chars": 6673
+ },
+ {
+  "id": 140,
+  "codex": "IX",
+  "ord": 40,
+  "en": "( codex IX ) Melchizedek",
+  "zh": "麦基洗德",
+  "rows": 516,
+  "file": "NHC-IX-40.coptic.txt",
+  "chars": 12455
+ },
+ {
+  "id": 141,
+  "codex": "IX",
+  "ord": 41,
+  "en": "( codex IX ) The Thought of Norea",
+  "zh": "诺雷亚的思想",
+  "rows": 52,
+  "file": "NHC-IX-41.coptic.txt",
+  "chars": 1363
+ },
+ {
+  "id": 142,
+  "codex": "IX",
+  "ord": 42,
+  "en": "( codex IX ) The Testimony of Truth",
+  "zh": "真理的见证",
+  "rows": 1112,
+  "file": "NHC-IX-42.coptic.txt",
+  "chars": 26488
+ },
+ {
+  "id": 143,
+  "codex": "X",
+  "ord": 43,
+  "en": "( codex X ) Marsanes",
+  "zh": "马尔萨内斯",
+  "rows": 1186,
+  "file": "NHC-X-43.coptic.txt",
+  "chars": 24931
+ },
+ {
+  "id": 144,
+  "codex": "X",
+  "ord": 44,
+  "en": "( codex X ) fragments",
+  "zh": "残片（X）",
+  "rows": 65,
+  "file": "NHC-X-44.coptic.txt",
+  "chars": 1049
+ },
+ {
+  "id": 145,
+  "codex": "XI",
+  "ord": 45,
+  "en": "( codex XI ) The Interpretation of Knowledge",
+  "zh": "知识的诠释",
+  "rows": 612,
+  "file": "NHC-XI-45.coptic.txt",
+  "chars": 19452
+ },
+ {
+  "id": 146,
+  "codex": "XI",
+  "ord": 46,
+  "en": "( codex XI ) A Valentinian Exposition",
+  "zh": "瓦伦廷派讲章",
+  "rows": 495,
+  "file": "NHC-XI-46.coptic.txt",
+  "chars": 14237
+ },
+ {
+  "id": 147,
+  "codex": "XI",
+  "ord": 47,
+  "en": "( codex XI ) 2a. On the Anointing",
+  "zh": "论膏抹",
+  "rows": 23,
+  "file": "NHC-XI-47.coptic.txt",
+  "chars": 676
+ },
+ {
+  "id": 148,
+  "codex": "XI",
+  "ord": 48,
+  "en": "( codex XI ) 2b. On the Baptism A",
+  "zh": "论洗礼 A",
+  "rows": 39,
+  "file": "NHC-XI-48.coptic.txt",
+  "chars": 1034
+ },
+ {
+  "id": 149,
+  "codex": "XI",
+  "ord": 49,
+  "en": "( codex XI ) 2c. On the Baptism B",
+  "zh": "论洗礼 B",
+  "rows": 38,
+  "file": "NHC-XI-49.coptic.txt",
+  "chars": 1091
+ },
+ {
+  "id": 150,
+  "codex": "XI",
+  "ord": 50,
+  "en": "( codex XI ) 2d. On the Eucharist A",
+  "zh": "论圣餐 A",
+  "rows": 19,
+  "file": "NHC-XI-50.coptic.txt",
+  "chars": 500
+ },
+ {
+  "id": 151,
+  "codex": "XI",
+  "ord": 51,
+  "en": "( codex XI ) 2e. On the Eucharist B",
+  "zh": "论圣餐 B",
+  "rows": 25,
+  "file": "NHC-XI-51.coptic.txt",
+  "chars": 572
+ },
+ {
+  "id": 152,
+  "codex": "XI",
+  "ord": 52,
+  "en": "( codex XI ) Allogenes",
+  "zh": "阿洛格尼斯",
+  "rows": 817,
+  "file": "NHC-XI-52.coptic.txt",
+  "chars": 21590
+ },
+ {
+  "id": 153,
+  "codex": "XI",
+  "ord": 53,
+  "en": "( codex XI ) Hypsiphrone",
+  "zh": "许普西弗罗涅",
+  "rows": 75,
+  "file": "NHC-XI-53.coptic.txt",
+  "chars": 1916
+ },
+ {
+  "id": 154,
+  "codex": "XI",
+  "ord": 54,
+  "en": "( codex XI ) fragments",
+  "zh": "残片（XI）",
+  "rows": 114,
+  "file": "NHC-XI-54.coptic.txt",
+  "chars": 1312
+ },
+ {
+  "id": 155,
+  "codex": "XII",
+  "ord": 55,
+  "en": "( codex XII ) The Sentences of Sextus",
+  "zh": "塞克斯图斯箴言",
+  "rows": 282,
+  "file": "NHC-XII-55.coptic.txt",
+  "chars": 8000
+ },
+ {
+  "id": 156,
+  "codex": "XII",
+  "ord": 56,
+  "en": "( codex XII ) The Gospel of Truth",
+  "zh": "真理福音（XII）",
+  "rows": 109,
+  "file": "NHC-XII-56.coptic.txt",
+  "chars": 3188
+ },
+ {
+  "id": 157,
+  "codex": "XII",
+  "ord": 57,
+  "en": "( codex XII ) fragments",
+  "zh": "残片（XII）",
+  "rows": 60,
+  "file": "NHC-XII-57.coptic.txt",
+  "chars": 1490
+ },
+ {
+  "id": 158,
+  "codex": "XIII",
+  "ord": 58,
+  "en": "( codex XIII ) Trimorphic Protennoia",
+  "zh": "三形首生的普罗特诺亚",
+  "rows": 551,
+  "file": "NHC-XIII-58.coptic.txt",
+  "chars": 20594
+ },
+ {
+  "id": 159,
+  "codex": "XIII",
+  "ord": 59,
+  "en": "( codex XIII ) On the Origin of the World",
+  "zh": "论世界的起源（XIII 节选）",
+  "rows": 10,
+  "file": "NHC-XIII-59.coptic.txt",
+  "chars": 405
+ }
+]

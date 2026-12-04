@@ -1,0 +1,80 @@
+# ( codex XI ) Hypsiphrone
+# NHC XI, ord 53  —  许普西弗罗涅
+# 底本：Marcion (Milan Konvicka), NagHammadi.msql, GPL v2
+# 标记：[page:line] 为抄本页码/行；'/' 为行末；'-' 为跨行连写；'?' 为存疑字母；'[...]' 为校补；'<...>' 为缩写。
+
+[69:21] #99 U+YIF[RONH]
+[69:22] #99
+[69:23] PjWWM?E? [ETBE NE]TA[U]
+[69:24] NAU EROOU? [\NT\N U+YI]FRO
+[69:25] NH: EU[OUWNh EBO]L? <hM>
+[69:26] PTOPOS \N?[TES<MN]T?>PAR
+[69:27] Q?ENOS: A[UW \SSWT]M E
+[69:28] NESSNHU? [  &`6+-$  ]F<AI>
+[69:29] <NW?Y> <MN> S?[  &`6+-$  A]U?W
+[69:30] EUsAjE M[\N NOUER]HU
+[69:31] <hN> OUMU[STHRION] ANOK
+[69:32] DE NEUs[O<RP> PE \N]W?P \N
+[69:33] SA[OUSA]./[   &`8+-$   ].PE
+[69:34] [     &`14+-$     ]\.
+[70:13] &(Lines 1--13 lacking)$
+[70:14] [   &`10+-$    ]OI?%89 AI+EI [EBOL]
+[70:15] [EPITO]P?O?[S \N]T?E TA<MNT/>[PAR]
+[70:16] QE[NOS] A?U[W] AE?IBWK E?[h]R?A?[I+]
+[70:17] EP?[KOS]M?OS[: T]O?TE AUTA
+[70:18] M[OI+ ETB]E? N?H[: \N]g?I? NH ETMHN
+[70:19] EP?[ITOP]OS \N?TE TAMNT/
+[70:20] PA?[RQEN]O?S?: A[U]W AI+BWK
+[70:21] EhRA?[I+ EPKOSM]O?S?: AUW PE
+[70:22] jAU NA?[I+ jE KESOP] AU+YFRO
+[70:23] NH? \RA?[NAXWRI \NS]ANBOL \M
+[70:24] P?M?A? [\NTES<M]N?T/?> PARQENOS:
+[70:25] TOT[E APETA]f?SW<TM> \NgI
+[70:26] FA<IN?[WY> PETN]I?f?E EhOUN?
+[70:27] <hN> T?[\SPHGH \N]S?N?O?f PW<R?s?>
+[70:28] NE?S? [EBOL: AU]W? PEjAf
+[70:29] jE? [ANOK PE F<AI]N?[W]Y?> .ON
+[70:30] A?.N[  &`6+-$  ]..[.].[.].[.].
+[70:31] ...[  &`6+-$  ].[....]U?A
+[70:32] ...[  &`6+-$  ]..[.].[.]I?TE
+[70:33] ...[    &`12+-$     ]Af
+[70:34] [
+[71:16] &(Lines 1--16 lacking)$
+[71:17] N?[
+[71:18] SW?R\M? \M?[
+[71:19] AfA.TE \N[   &`9+-$    O]U
+[71:20] E?PIQUMIA[   &`9+-$    T]H?
+[71:21] [P]E \N?NIKEsW<jP> \N?[RWM]E
+[71:22] H%80 \NTANAU EURW?[ME PEI]
+[71:23] NE \NSNO?[f]H%80   &`8+-$   ]E
+[71:24] hO EBOL[   &`9+-$    ].TE
+[71:25] \NNOUL[   &`10+-$    KW]<hT>
+[71:26] <MN> OUO?.[   &`9+-$    <h]N> NEf
+[71:27] gIj: TOTE AN[OK PEj]AI+
+[71:28] [N]Af jE \M?PEfs?[E EhR]A?I+ E
+[71:29] [j]WI+ \NgI F?[<AINWY> \MP]Ef
+[71:30] [S]W<RM>:.[   &`8+-$   N]A?U EU
+[71:31] [R]WME N?[   &`10+-$    ]f:
+[71:32] [..]...[    &`11+-$    ]U?
+[71:33] [     &`14+-$      ]<MN>
+[71:34] [     &`14+-$      ]AU
+[71:35] [     &`14+-$      ]N?A?
+[71:36] &(3+- Lines lacking)$
+[72:16] &(Lines 1--16 lacking)$
+[72:17] [       &`18+-$        ]N?.
+[72:18] .O?[      &`16+-$       ]GAR? ET?Af
+[72:19] jOO?[f    &`11+-$    ].N F<AI?NWY>
+[72:20] PAI+[  &`6+-$  ].E[.].AI+NAU EROf?
+[72:21] AU[W PEjAf] NAI+ jE U+<YIFR>ONH
+[72:22] ET[BE OU KsOO]P? [\N]SABOL \MMOI+
+[72:23] OUW[h \MMOK \NSWI+:] AUW tNA
+[72:24] T?A?MO?[K EROOU: AN]OK D?E AEI
+[72:25] O?UA<hT?> [\NSWf: NEI+]sO[O]P GAR
+[72:26] [\N]h?RAI?+ [<hN> OUNOg] \NhOTE?: AUW?
+[72:27] A?fTA[MOEI] EU?PHGH \NSNO?[f]
+[72:28] E?SgO?[LP EBOL: ES]t KW<hT?>[
+[72:29] [.]EE[   &`9+-$    ]PEjAf?[
+[72:30] [.]EA?.[   &`8+-$   ]W?K? \M.[
+[72:31] [..]..[
+[72:32] [.]..[
+[72:33] [..]U?\N?[

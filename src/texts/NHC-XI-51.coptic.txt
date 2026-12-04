@@ -1,0 +1,30 @@
+# ( codex XI ) 2e. On the Eucharist B
+# NHC XI, ord 51  —  论圣餐 B
+# 底本：Marcion (Milan Konvicka), NagHammadi.msql, GPL v2
+# 标记：[page:line] 为抄本页码/行；'/' 为行末；'-' 为跨行连写；'?' 为存疑字母；'[...]' 为校补；'<...>' 为缩写。
+
+[44:13] &(Lines 1-13 lacking)$
+[44:14] [.]. h?\N? T[
+[44:15] [.]\.<TM?MEEU?E?[.].EU[
+[44:16] [..]P?LOGO?[S] \MPEAM?[
+[44:17] [ &`6+-$PE]T?OUAAB PE[
+[44:18] [ &`8+-$  ]\NNE E<Mf>.[
+[44:19] [ &`8+-$  OU]TROFH <50M[N>50 OU]
+[44:20] [SOU &`6+-$]sHRE EK.[
+[44:21] [ &`6+-$T]ROFH \MPT?[
+[44:22] [ &`7+-$ ].R NEN \MPE?[
+[44:23] [ &`7+-$ ]<h?M> PW[W<50N]h?>50[
+[44:24] [ &`7+-$ ]\N AU[
+[44:25] [ &`7+-$ ]L?O \MM?A?[
+[44:26] [ &`7+-$ ] \N?fsOU?[sOU EN]
+[44:27] [.....E]T?E PEE[I PE
+[44:28] [ &`6+-$]T?EK?K?LHS?[IA
+[44:29] [ &`11+-$    ].U[
+[44:30] [.....E]K?TOU?B[HU
+[44:31] ..K[.\N]T?AK PjAEI?S hO?[TAN]
+[44:32] EKs?[AN]MOU <hN> OUTO[UBO K]
+[44:33] NATOUB ATREf..[
+[44:34] OUAN NIM ETNAjI? M?[AEIT]
+[44:35] {2#26}2hH<Tf> AUTROFH <MN?> [OUSOU]
+[44:36] {2#26}2PEAU NEK sA ANHh?[E hA]
+[44:37] {2#26}2MHN #26

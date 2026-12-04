@@ -1,0 +1,24 @@
+# ( codex XI ) 2d. On the Eucharist A
+# NHC XI, ord 50  —  论圣餐 A
+# 底本：Marcion (Milan Konvicka), NagHammadi.msql, GPL v2
+# 标记：[page:line] 为抄本页码/行；'/' 为行末；'-' 为跨行连写；'?' 为存疑字母；'[...]' 为校补；'<...>' 为缩写。
+
+[43:20] [<TN>s]WP hMA?[T \NTOO<TK> \N<TN>\R]
+[43:21] [EUXARI]ST?EI PIW[T EN\RPMEUE]
+[43:22] [ETB]E? PEKsHR?[E <IHS> PEXRH]
+[43:23] [STOS jE S]EE?I? A?BA?[L
+[43:24] [ &`8+-$  A]h?ORA[TON
+[43:25] [ &`6+-$]A?N \Ns[
+[43:26] [ &`6+-$]\M?<PK>s[HRE
+[43:27] [ &`7+-$ ]\.<Tf>AGA?[PH
+[43:28] [ &`6+-$]\M?MAU? A?T?[
+[43:29] [ &`6+-$]. \M?[
+[43:30] [ &`8+-$  ].EU ATG?[NWSIS]
+[43:31] [....]SE?EIRE \MPEKO[UW]sE?
+[43:32] [hI<TN> P]REN \N<IHS> PEX[RHS]TOS
+[43:33] [AUW SEN]A?E?IRE \MPEKOUWsE
+[43:34] [tNOU <MN>] O?UAEIs NIM EUjHK
+[43:35] [ABAL \NX]ARIS NIM hI TOUBO
+[43:36] [NIM PE]A?U NEK hI<TN> PEKsH
+[43:37] [RE AUW] P?[E]K?MISE <IHS> PXRH
+[43:38] [STOS jI]N? [tN]OU sA ANHhE hAMHN

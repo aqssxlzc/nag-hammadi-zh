@@ -1,0 +1,500 @@
+# ( codex XI ) A Valentinian Exposition
+# NHC XI, ord 46  —  瓦伦廷派讲章
+# 底本：Marcion (Milan Konvicka), NagHammadi.msql, GPL v2
+# 标记：[page:line] 为抄本页码/行；'/' 为行末；'-' 为跨行连写；'?' 为存疑字母；'[...]' 为校补；'<...>' 为缩写。
+
+[22:1] [   &`10+-$    O]UTE <hN>[
+[22:2] [   &`10+-$    ]EI AhO[UN
+[22:3] [   &`10+-$    ]T?XORHG?[IA
+[22:4] [   &`10+-$    ]R \MMAEI?[
+[22:5] [   &`10+-$    ]NETE.[
+[22:6] [   &`10+-$    ]\N?P.[
+[22:7] &(Lines 7-15 lacking)$
+[22:16] [    &`12+-$     tNA]jE P?AMUS?-
+[22:17] [THRION ANEEI ET]s?OOP NHEI <MN?>
+[22:18] [NETNAsWPE N]H?EI NEEI gE NEN-
+[22:19] [TA<hM>ME APH ET]sOOP: PIWT ETE
+[22:20] [PEEI PE TNOUN]E \MPTH<Rf> PIAT-
+[22:21] [sEjE ARAf ET]sOOP <hN> TMONAS
+[22:22] [E\fsOOP OUAEET]\f? <hN> PKARW\f PKA-
+[22:23] [RW\f \NDE P]E? PSgRA<hT>: EPEI OUN
+[22:24] [NEfsOO]P? \MMONAS AU?W? NE<MN>
+[22:25] [LAUE sO]O?P hATEfEhH E\fsOOP
+[22:26] [<hN> TD]U?AS AUW <hN> PSAEIs: PEf-
+[22:27] [S]A?EIs \NDE PE TSIGH NEU\NTE\f \N-
+[22:28] [D]E? \M?M?EU \MPTH<Rf> EUsOOP \Nh-
+[22:29] [RHI+ \N]hH<Tf> AUW POUWsE <MN>
+[22:30] P?s?WPE PMAEIE <MN> PgW
+[22:31] N?EEI gE <hN>ATjPAU NE PNOUTE
+[22:32] [AfE]I? ABAL PsHRE PNOUS \MPTH-
+[22:33] [R]\f? ETE PEEI PE jE ABAL <hN> TNOUNE
+[22:34] \MPTH<Rf> EREPE\fKEMEUE sOOP
+[22:35] PEEI GAR NEOUNTE<fB> \MMEU <hM?>
+[22:36] PNOUS ETBE PTH<Rf> \NGAR A\fjI
+[22:37] \NOUMEUE \N<sM>MO NE<MN>LAUE
+[22:38] \NGAR sOOP hATEfEhH: ABAL <hM>
+[22:39] PMA E<TM>MEU \NTAf PE ENTAhKIM
+[23:16] &(Lines 1--16 lacking)$
+[23:17] [.]..[
+[23:18] AEI..[....].[  &`7+-$   ].O?[UPHGH]
+[23:19] ESBEBE T?EEI g?E? [TE TN]OUNE? [\MPTH]-
+[23:20] R\f AUW MONAS? [PE E]<MN>L[AUE hA]-
+[23:21] TEfEhH: TMAhS?\N?[T]E \NDE [\NPHGH]
+[23:22] EfsOOP <hN> TS?I?GH? AUW [EfsE]-
+[23:23] jE <NM>MEf OUAE?E<Tf> TM?[Ah\fTOE]
+[23:24] \N?DE KAT?A? QE \NTAf P?EN?[TAh\f]-
+[23:25] W?Rf ABAL \MMA\f OUAE?[E<Tf> <hN> T]-
+[23:26] MAh\fTOE EfsOOP <hN> T?[MAh]-
+[23:27] <sNT>sESE A\fs<RP> EIN[E \MMAf]
+[23:28] O?UAEE<Tf> AUW <hN> TMAh<SN>[TE AfOU]-
+[23:29] WNh ABAL \MPE\fOUWsE? [AUW]
+[23:30] <hN> TMAh\fTOE A\fPWRs [ABA]L?
+[23:31] \MMAf OUAEE<Tf>: NEEI \MMEN E-
+[23:32] TfE TNOUNE \MPTH<Rf> MAR\N?[EI]
+[23:33] \NDE AhOUN APEfOUWNh AB[AL]
+[23:34] AU?W TEf<MNT>XRHSTOS <MN> TEfg?I?
+[23:35] \NEI API<TN> <MN> PTH<Rf> ETE PEEI
+[23:36] PE PsHRE PIWT \MPTH<Rf> AU-
+[23:37] W PNOUS \MPPNEUMA NEU\N-
+[23:38] T?Ef \NGAR \MMEU \MPEEI ATEhH \M
+[24:15] &(Lines 1--15 lacking)$
+[24:16] [       &`18+-$        ].[
+[24:17] [       &`17+-$       ]N?E?[
+[24:18] [....]PI?.[.....]E? ET\M?M?E?U OUPH-
+[24:19] [GH PE] PEEI? [OUPE]T?OUW<Nh> ABAL PE
+[24:20] [<hN> TS]I?GH AU[W O]U?NOUS \MPTH<Rf>
+[24:21] [PE Ef]sOOP? h\N? OUMAh<SN>TE <MN>
+[24:22] [PW]<N?h> \NTA\f \NGAR PE PRE\fTEU
+[24:23] [O ABAL] \M?PT?H<Rf> AUW Q?[U]POSTASI?[S]
+[24:24] [OUAEE<TS>] \MPEIWT ET?E [T]E?EI TE TEN?
+[24:25] [NOIA T]E? AUW [2T]2gI\N\N<Tf> API<TN> \MP?-
+[24:26] [SA \M]P?SANPI<TN> \NTAREfOUWsE?
+[24:27] [\NgI] P<sR>P \NEIWT AfOUAN<hf> A?-
+[24:28] [BAL N%87]hRHI+ \NhH<Tf> EPEI OUN ETB[H]-
+[24:29] [<Tf> ERE]POUW<Nh> ABAL sOOP \MP?-
+[24:30] T?HR?[\f] EEIjOU DE \MMA\f APTH<Rf>
+[24:31] j?E P?OUWsE \MPTH<Rf> AfjI DE \M-
+[24:32] P?M?EUE \NtMINE ETBE PTH<Rf> EEI-
+[24:33] [j]OU DE \MMAS APMEUE jE PMONO-
+[24:34] G?ENHS PNEU \NGAR APNOUTE \N?-
+[24:35] TMHE PEt EAU \NTNOUNE \MP-
+[24:36] TH<Rf> ETBE PEEI \NTA\f PE\NTA\f-
+[24:37] OUAN<hf> ABAL OUAEE<Tf> <hM> PMO-
+[24:38] NOGENHS AUW \NhRHI+ \NhH<Tf>
+[24:39] A\fOUW<Nh> ABAL \MPATsEjE A-
+[25:1] [RAf
+[25:16] &(Lines 1--16 lacking)$
+[25:17] [.].[     &`13+-$     ]P?..[
+[25:18] [.]NE?[.....].[  &`6+-$  ]TMH[E AU]-
+[25:19] NEU AR?[A]f? Efh?[MAST] <h?N> TMON[AS AU]-
+[25:20] W <hN> TD?U?AS A[UW <h]N?> TTETRA?[S Af]-
+[25:21] s<RP> \N?EINE ABA[L] \M?PMON[OGENHS]
+[25:22] [<50MN>50] P?h?O?[RO]S? AUW? P?h?OROS [PE PREf]
+[25:23] [PW<Rj> A]B?AL \M?P?TH<Rf> [AUW PTAj]-
+[25:24] [RO \MPTH<50R]f?>50 E?UsOOP \N[
+[25:25] [   &`10+-$    ].P?sE \N?[
+[25:26] [.....PNO]U?S PE A?UW?[
+[25:27] &(Two lines lacking)$
+[25:28] [   &`8+-$   ].[
+[25:29] \M?Ps?[HRE O]U?AT?[sEj]E AR?A?[f P]E? [A]-
+[25:30] P?T?H?[<Rf>] \MP?TH<Rf> A?UW PTAjR[O]
+[25:31] <MN> [ThU]P?OSTASIS \M?PTH<Rf> PK?[A]-
+[25:32] TAP[ETAS]MA \NS?I?G?[H]: PAR?XI?E?-
+[25:33] R?EU?[S PE \MMH]E P?[EEI ETEUN]T?[Ef \M]-
+[25:34] M?EU \NTECO?U?SIA \M?BWK AhOUN A-
+[25:35] NE?T?OUAAf \NNETOUAA\f: EfOU-
+[25:36] [W]Nh \MMEN AhOUN \MPEAU \N-
+[25:37] [N]AIWN EfEINE \NDE ABAL \NT-
+[25:38] X?ORHGIA AU[2St]2NOUBE: TANATOLH
+[26:17] &(Lines 1--17 lacking)$
+[26:18] [ET]\NhR?[HI+ \NhH<Tf> \NTAf PE PE]N?-
+[26:19] [T]A?fOUAN?[<hf> ABAL] E?N?[TAf]P?E P-
+[26:20] [AR]X?A?ION \N?[\RPEEI] AUW [P]E?hO \M-
+[26:21] [PTH]<R?f> AUW? [NE]f? EMAhT?E? \MPTH-
+[26:22] [<Rf> PH] E?TjASI? [AP]T?H<Rf?> [A]N?E?E?I \MMEN?
+[26:23] [TEUO] P?EXRHS?T?OS A?[BAL AT<Rf>
+[26:24] [TEhAS] \NQE \NTAUTEh?[AU hATEhH]
+[26:25] [\NTESgI]\N\NEI AP?[IT\N SEjOU DE]
+[26:26] [\MMA\f] A?RA\f jE [
+[26:27] [   &`10+-$    ]\.[
+[26:28] &(One line lacking)$
+[26:29] [...EfOUA<Nh> AB]A?L? [EN ALLA OUA]-
+[26:30] h?[ORAT]OS AR?[AU P]E EU?[gW h\M] P?hO-
+[26:31] ROS AUW OU\N?TE\f \M?M?[EU N]\f?TOE
+[26:32] \NgAM OURESPW<Rj> M[\N O]U?RES-
+[26:33] [T]A?<jR>O? OUR?E?[12S]12[4f?]4t MORFH? [A]U?W OU-
+[26:34] R?[ESjPE OUSIA: ANAN OUAEET]\N?
+[26:35] MH ENE EIsPE [2E]2\N?A?\R?NOEI \N?
+[26:36] NEUPROSWPON <MN> PXRO?NOS
+[26:37] AUW \NTOPOS NEEI \NTAhAN?
+[26:38] EINE ARjOU ABAL jE AhOUS.[
+[27:15] &(Lines 1--15 lacking)$
+[27:16] [     &`14+-$      ]Ej[
+[27:17] [     &`13+-$     ]\NSES[
+[27:18] [   &`10+-$    AB]A?L <hN> NIM?[A]
+[27:19] [    &`12+-$     ]P?: TAGA?P?H?[
+[27:20] [   &`8+-$   ]P?A<hT> A?BAL [
+[27:21] [....P]P?L?HRWMA TH?[<50R]f?>50[
+[27:22] [  &`6+-$  ]PEgW? \RhUP?[OME]-
+[27:23] [NE \NOUA]EIs NIM AUW?[
+[27:24] [  &`6+-$  ].KAI GA?R AB?[AL <hN>
+[27:25] [  &`7+-$   ].P?OUA?E?I?s?[
+[27:26] [  &`6+-$  ].EI hOUO?[.].[
+[27:27] &(One line lacking)$
+[27:28] [   &`9+-$    ]s?[  &`7+-$   ]N?[
+[27:29] [ETE TEEI TE] T?APOD?E?ICI?S? \N<Tf>[NAg]
+[27:30] [\NAGAPH ET]B?E EU \N?DE jE OURES?-
+[27:31] [PWR]\j? A?BAL <MN> OURESTAjRO
+[27:32] [AU]W? OURESjPE OUSIA <MN> OURES-
+[27:33] [t M]ORF?H \NQE \NTAhA<hN>KAUE
+[27:34] [jOO]S? S?[E]j?OU \NGAR \MMA\f APhO-
+[27:35] [RO]S? jE? [OU]N?T?E\f \MMEU \NgAM
+[27:36] [S]\N?TE O[UR]E?SPW<R[2\j>]2 ABAL AUW
+[27:37] [O]U?RES?[TA]j?RO EPEI SPWRj \M-
+[27:38] [P]BU[QOS] ABAL <hN> [2\N]2AIWN jEKA-
+[28:1] [SE
+[28:15] &(Lines 1--15 lacking)$
+[28:16] [..].[
+[28:17] N?N T?[
+[28:18] NEEI g[E
+[28:19] EI \NOU.[
+[28:20] [.].N. \MPB[UQOS
+[28:21] [G]A?R [T]E? TMOR?F?H? [.].[
+[28:22] [...].E? \MPIWT? \NT?[MHE
+[28:23] [AUjO]OS jE PEXRH?[STOS
+[28:24] [....].E PEPNEUM?[A
+[28:25] [.....] \MP?MON[OGENHS
+[28:26] [....]E?T?E? [O]UNT?E?[
+[28:27] [.....].[.]....[
+[28:28] &(One blank line)$
+[28:29] [.]T? O[UTETNA]sW?S? [TE <MN> OUA]-
+[28:30] N?AGKAION? A<TRN>[sINE <hN>]
+[28:31] OUWRj \N?hOUO M?\N? [OUgW]
+[28:32] \NSA NGRAFAUEIE AUW? [NET]-
+[28:33] TEUO \N\NNOHMA ETBE P?[EEI]
+[28:34] \NGAR SEjOU \MMAf? \N?g?[I]
+[28:35] NARXAIOS jE \NTA?[U]TEU?A?[U]
+[28:36] ABAL hI<TM> PNOUT?[E] M?AR[\N]
+[28:37] \MME \NDE ATEf<M[NT>]<RM>M[A]-
+[28:38] O \NATg\NRET\S Af?[O]U?Ws[E]
+[29:16] &(Lines 1--16 lacking)$
+[29:17] [      &`16+-$       ].U?[
+[29:18] [      &`15+-$      D]O?ULEI?[A]
+[29:19] [      &`15+-$      ]HP At
+[29:20] [    &`12+-$     \M]P?[E]f?sWPE
+[29:21] [    &`12+-$     ]RE \MP?[E]UBIOS
+[29:22] [  &`7+-$    SEgW]<sT> <hN> [OU]W<Rj>
+[29:23] [APBIBLI]D?I?ON \NTGN?W?SIS:
+[29:24] [SEgW<sT>] \N?DE AhOUN AP?P?RO?[SW]-
+[29:25] [PON \NNEU]E?RHU: TTET?[RAS E]-
+[29:26] [<TM>MEU ASTE]U?O ABA?[L] \N?[TTET]R?[AS]
+[29:27] [ETE TEEI TET]A?P?L?O?[GOS <M]N?> PW?-
+[29:28] [N]\h? [AUW PRWME <MN> T]E?KK?[LH]-
+[29:29] [S]I?A? [PATSW]W?NT? [\NDE A]\f?TEUO
+[29:30] ABA?[L \MPL]OGOS <M[N> P]W?Nh: PLO-
+[29:31] G?OS \M?[ME]N? [A]PEAU \M[P]ATsE-
+[29:32] jE A[RA]f? PW<Nh> \ND[E] APEAU \N-
+[29:33] TSI[GH]./ PRWME \NDE? APE\fE-
+[29:34] A?U [\MM]I?N \MMA\f TE[K]KLHSIA
+[29:35] \NDE [A]P?EAU \NTMHE? TEEI gE
+[29:36] TE TTE?[TR]A?S ETOUjPO \MMAS
+[29:37] K?ATA [PTA]N<TN> \N[4P]4tATjPA[4\f]4S
+[29:38] A?UW [T]T?ETRAS EsAROUjPAS
+[30:15] &(Lines 1--15 lacking)$
+[30:16] ..\N?[   &`10+-$    TDEKA TA]-
+[30:17] B?AL h\M? [PLOGOS <MN> PWW<Nh>]
+[30:18] AUW TD?[WDEKAS TABAL <hM> PRW]-
+[30:19] ME <MN?> T?[E]K?[KLHSIA AUsWPE \NOU]-
+[30:20] TRIAK?[O]NTAS [PATETRIAKON]-
+[30:21] T?AS g?E? PE \NN[AIWN ETtKAR]-
+[30:22] [PO]S E[fA]BAL <hN> T?E?T?[RIAKONTAS]
+[30:23] [SE]P?H?T? AhOUN \NKO?[INWNOS]
+[30:24] [ALLA S]EEI ABAL \N?[OUWT Ef]-
+[30:25] P?[HT <50h]N?>50 N?[AI]WN? <M[N> NIAT?sA]-
+[30:26] POU [AUW] N?IATs?[APOU \NTAROU]-
+[30:27] g?W[<sT> ARAf AUt EAU APN]O?[US]
+[30:28] E?PEI? [OUATs]A?P?[\f PE Efs]OO?[P]
+[30:29] <hM> PP?[LHR]W?MA AL?[LA AS]E?INE?
+[30:30] \MMEN A?[BA]L? \NgI [T]D?[EKA] TABA?[L]
+[30:31] <hM> PLO?[G]O?S <MN> PWW?[N]h \Nh\N-
+[30:32] DEKA hW?S ATREPPL[HR]W?MA
+[30:33] sWPE? \NOUhEKATON[TAS] AUW
+[30:34] TDWD[E]KAS TABAL <hM?> P?R?WM?[E]
+[30:35] <MN> TEKKLHSIA ASE[INE] A?BAL AS[\R]-
+[30:36] PMAAB hWS ATRE[T<s]N?T?> sE?
+[30:37] SE sWPE \NPPLH[RW]MA \NT?-
+[30:38] RAMPE AUW TRAMP?[E] \M?PjAE?I?[S]
+[31:14] &(Lines 1--14 lacking)$
+[31:15] [        &`20+-$         ].[
+[31:16] [        &`20+-$         ]BA[L]
+[31:17] [        &`20+-$         ]\N.
+[31:18] [      &`16+-$       TELE]I?OS
+[31:19] [      &`15+-$       T]E?LEION
+[31:20] [     &`13+-$     AU]W? KATA FO?
+[31:21] [     &`14+-$      ]A?N PE A\R?
+[31:22] [      &`15+-$      hO]R?OS AUW?
+[31:23] [       &`18+-$        ]h?ORO?[S]
+[31:24] [       &`18+-$        ]NE.[
+[31:25] [       &`18+-$        ].[
+[31:26] &(One line lacking)$
+[31:27] [       &`18+-$        P]M?EGE[QOS]
+[31:28] E?T?f?[     &`14+-$      ]\N?t<50M[N>50]
+[31:29] TXR?[HSTOS   &`8+-$   ]A\f PW?-
+[31:30] WN?[\h  &`7+-$   ]N?[....]s?WP hI-
+[31:31] SE P?[  &`7+-$   ]E.[...]T?H hI<TM>
+[31:32] FO T?[  &`7+-$   ].EI?[..<N]N?>AhRE
+[31:33] PP[LHRWMA...]AR?[..]E \NTA\fOU-
+[31:34] As?[\f  &`7+-$   AU]W? AfOU?WsE
+[31:35] ABW?[K ABAL <hN>] T?MAhMAABE Ef-
+[31:36] sOOP [\NSUZUG]OS: \MPRWME <MN>
+[31:37] TEKKLH?[SIA ETE] T?EEI TE TSOFIA A\R-
+[31:38] TPE \M[PMAAB <Nf>]\N PPLHRWMA
+[32:13] &(Lines 1--13 lacking)$
+[32:14] [.].[
+[32:15] OU[
+[32:16] <Pf>[
+[32:17] \ND?[E                 AU]-
+[32:18] W AS?s?[
+[32:19] GOS ETE[
+[32:20] NIA <MN?>
+[32:21] \NGAR A?[
+[32:22] \M?PTH?[<Rf>
+[32:23] [.]tM[
+[32:24] [.].O.[
+[32:25] [
+[32:26] F?O?[
+[32:27] AU\R.[
+[32:28] \NDE[      &`15+-$      ].U?.E?
+[32:29] TOUP[     &`14+-$      ]P?T?H-
+[32:30] <Rf> \Nh[     &`14+-$      ]\f AU-
+[32:31] W \NTAf?[....]..[   &`8+-$   ]E Af-
+[32:32] EIRE \N.[....]P.[  &`6+-$  ]P?MEU-
+[32:33] E <MN> \N[....]..[....PPL]H?RW-
+[32:34] MA hI<TM> P?[L]OG?O?[S  &`6+-$  ]\N?TEf-
+[32:35] SARC N?EEI gE? [NE NAIWN E]t?NE?
+[32:36] \MMAU \NTAREP?[LOGOS] EI AhOUN
+[32:37] ARAS KA[4Q]4TA QE? [\NTAhI]<sRP> \N-
+[32:38] jOOS AUW P[H ETsW]P?E? sA
+[32:39] PATsA<Pf> A[fEINE]A?BAL \N
+[33:10] &(Lines 1--10 lacking)$
+[33:11] [     &`14+-$      \M]P?ATOU
+[33:12] [      &`15+-$      ] ABAL \N-
+[33:13] [      &`15+-$      ]hA<Pf> A
+[33:14] [    &`12+-$     ]P?S?UZUGOS AU?-
+[33:15] [W   &`10+-$    ]. TgINHSIS <MN>
+[33:16] [.].EUT?[  &`6+-$  ]TEUO ABAL \MPE-
+[33:17] [X]RH?STO?[S....]RT?E AUW NES?PER-
+[33:18] MA: \N[     &`13+-$     ]B \NPsE-
+[33:19] jE .E?[.....NENTUP]W?SIS \MP\s-
+[33:20] W<fT?> A?[  &`6+-$  ].[..O]U<MN>TTE-
+[33:21] LEI[O]S? [EPEIDH O]UMORFH \NTE-
+[33:22] LE[IA TE<TS>s]E? [A]BWK ATPE AhOUN?
+[33:23] [APPLHR]WM?[A] \MPEfOUWs[E]
+[33:24] [RW A\RSU]N?EUD?OKEI <MN> PhISE
+[33:25] [ALLA AU]\R?K?WLUE \MMA?f A?UE?
+[33:26] .[.....]..E \MMAf hI<TN> [P]h?O-
+[33:27] ROS E?T?E PE?EI PE hI<TN> P[S]UZU-
+[33:28] GOS EPEI[D]H TESDIORQWSIS NA-
+[33:29] sWPE EN hI<TN> LAUE EIMHTI
+[33:30] hI<TN> P\S?s?HRE \MMIN \MMA[2S]2
+[33:31] PEEI ETE P?W?f TH?<R?f> PE PPLH-
+[33:32] RWM?A \NT<MNT>NOUTE A<fR>hNEf
+[33:33] \NhRHI+ \NhH<Tf> SWMATIKWS
+[33:34] AKWE \N\NgAM AUW AfEI API<TN>
+[33:35] N[2E]2EI \NDE AhATSOFIA sAPOU
+[33:36] \NTAREf?PWT ATPE ABAL \N-
+[33:37] hH<TS> \N?g?[I] P?ES?sHRE ASSOU-
+[33:38] WWN[\S \NG]A?R ESsOOP <hN> OU
+[34:9] &(Lines 1--9 lacking)$
+[34:10] .NE?.[    &`12+-$     <hN> OUhW]-
+[34:11] <T?R> AUW? [<hN> OUAPOKATASTASIS AU]-
+[34:12] L?O: TOU.[
+[34:13] [.]E \N\NSN?[HU
+[34:14] NEEI \MPEU.[
+[34:15] AhIsWPE[   &`9+-$    ]K?.[
+[34:16] EUhWOU NEE?[I NE P...]I?SMOS [\M]-
+[34:17] ME?N? AfLOTE[  &`7+-$   ]\N?DE? Ah?O?[UN]
+[34:18] <MN> \NSW[    &`11+-$    ] \M-
+[34:19] MAS NEE?[I gE NETE NEUN]E?U A?R?AI+
+[34:20] PE NEEI E?T?\N?[ &`5+-  $N]E?[E]I? \N-
+[34:21] TAhI<MK>MOUK?[OU &`5+-  $]EI P?I?-
+[34:22] [M]O?U AULOTEU[  &`7+-$   ]A?S
+[34:23] [AU]W AS\RMET[A]N?O[EI AUW AS]-
+[34:24] [\R]A?ITEI \MPIWT \NTM[HE ESjOU]
+[34:25] \MM?[A]S ESTW AhIK?[WE \NSWEI]
+[34:26] \MP?A?SUZUGOS ET?B?E? [PEEI t]\M?
+[34:27] PBAL \NPKETAjR?O t\MPsA
+[34:28] \NNEEI EtsWP? \MMAU NE-
+[34:29] EIsOOP: PE <hM> PPLHRWMA
+[34:30] EEITEUO ABAL \NNAIWN AUW
+[34:31] EEIt KARPOS <MN> P?ASUZUGOS
+[34:32] ASSOUW<NS> \NDE jE NEOUEU TE
+[34:33] AUW EU PENTAfsWPE \M-
+[34:34] MAS AU<sP> hISE gE \MPESNEU
+[34:35] PAjEU <SS>WBE EPEI ASgW OU-
+[34:36] AEE<TS> AUW ASTAN<TN> \MPAT
+[34:37] sA<Pf> PAjE\f <50S[S>50WB]E? \NDE EPEI
+[34:38] ASsAA<TS> A?BAL [<hM> P]E?SSUZU-
+[35:1] [GOS
+[35:8] &(Lines 1--8 lacking)$
+[35:9] [        &`19+-$        ].[
+[35:10] A?B[A]L .[.....<IHS> <MN>]T?SOFIA?
+[35:11] \MMEN AUgWL?[P \MPS]WNT: EP?[EI]
+[35:12] OUN \NSPERMA? [\NT]S?O?F?IA SEOE[I]
+[35:13] \NATjWK ABA[L AU]W \NAMORF[OS]
+[35:14] A<50IH?[S>50 R%87]EPIN[OEI \N]OUKTISIS \N[t]-
+[35:15] MI[NE] A?fSW?[WNT] \MMAf \N\N-
+[35:16] S?P?ER?MA ER?[ETS]OFIA \RhW\f <NM>-
+[35:17] M?Ef: EPEI GA?[R <h]N>SPERMA NE
+[35:18] AUW <M?N?>[MORFH] \M?M?AU AfE?I A-
+[35:19] hRH[I+ AUW AfEINE] ABAL \MPI-
+[35:20] PLHR?[WMA \NTE h]\N?[AI]WN EU\MPI?-
+[35:21] T?OP?O?[S ENIAT]S?WWNT: hWO?[U \N]-
+[35:22] NIA?[IWN NE N]A?PTUPOS \MP[12I?]12[P]-
+[35:23] [L]H?[RWM]A? <MN?> PIWT PIATs?[A]-
+[35:24] [<Pf> hA]P?ATSWWNT \MMEN A?[f]-
+[35:25] [\N PTU]P?OS \MPATSAAN<Tf?>
+[35:26] [ABAL A]B?A?L \NGAR <hM> P?A?TSA?
+[35:27] A?\N?T\f? EREP?IWT EINE ABAL A-
+[35:28] hOUN ATMORFH PSWW<NT> \N-
+[35:29] DE QAEIBES TE \NNET<sRP> \N-
+[35:30] sOOP PEEI gE <IH>S AfSW-
+[35:31] W<NT> \NTKTISIS AUW AfDHMI-
+[35:32] OURGEI ABAL <hN> \NPAQOS E<TM>
+[35:33] PKWTE \N\NSPERMA AUW Af-
+[35:34] PWRj \MMAU ABAL \NNOUERHU
+[35:35] AUW \NPAQOS ETSA<TP> A<fN>TOU
+[35:36] AhOUN APPNEUMA NEQAU
+[35:37] \NDE Ah[O]UN? ANSARKIKON: sA-
+[35:38] ARP gE [AB]A?L <hN> NIPAQOS TH-
+[36:1] [ROU
+[36:7] &(Lines 1--7 lacking)$
+[36:8] P?EN?[
+[36:9] OUTE N?[  &`6+-$  ].[..].E?.s?
+[36:10] \MMAf? [EPEI O]U?N TPRONOIA
+[36:11] ASt [4AMIO?]4 \N?[TD]I?O?RQWSIS ATEU-
+[36:12] O? ABAL \N<50h?[N>50h]A?EIBES? <MN> <hN>
+[36:13] hIKWN \N[NET]sOOP [jIN] \N-
+[36:14] sARP <MN?> [NET]sOOP? [AU]W
+[36:15] NETNAsW?[PE T]EEI g?[E T]E? T?OI-
+[36:16] KON[O]M?IA \NP?[I\R]P?ISTEUE \MM?[A]S
+[36:17] \N<IHS> ETBE [PENT]A?f?ShEEI \M-
+[36:18] PTH<Rf> \N[<hN>TAN<TN> M]\N? <hN>
+[36:19] hIKWN <50M?[N>50 <hN>hAEIB]E?S? \N-
+[36:20] TAREfEIN?E? A?[BAL AN] \Ng?I
+[36:21] <IHS> AfEINE A[BAL \M]M?[A]U? \M-
+[36:22] PTH<Rf> NAPEP?L?H?[RWMA]
+[36:23] <M?N> TSUZUGOS ETE N?[EEI NE] \N?-
+[36:24] AGGELOS hAMA GAR h[\N TSUG]-
+[36:25] XW?[R]HSIS \MPPLH?[RWMA]
+[36:26] hAP?ESSUZUGOS T?[E]UO? [AB]A?[L]
+[36:27] \N\NAGGELOS EfsOOP <hM>
+[36:28] POUWsE \MPIWT: PEEI \N-
+[36:29] GAR PE POUWsE \MPIWT A-
+[36:30] <TM>TRELAUE sWPE <hN> P-
+[36:31] PLHRWMA OU<sN> SUZUGOS
+[36:32] POUWsE gE \MPIWT PE
+[36:33] TEUO ABAL \NOUAEI[3\N]3s NIM
+[36:34] AUW t KARPOS: ATRES<sP>
+[36:35] hISE gE NEPOUWsE EN
+[36:36] \MPIWT PE: ESsOOP \NGAR
+[36:37] \NhRHI+ \NhH<TS> O?U?A?EET[2S]2 OU-
+[36:38] <sN> PESSUZU[GOS]: MA<RN>
+[37:7] &(Lines 1--7 lacking)$
+[37:8] .[
+[37:9] \N?K?E?O?UE?E?[I
+[37:10] PMAhSNEU A?[
+[37:11] PsHRE \NKEO?U?[EEI
+[37:12] TE T?[T]E?T?RAS \MP?KO[S]MOS [AUW]
+[37:13] t[T]E?[T]RAS ASTEUO ABAL \NK[AR]-
+[37:14] P?[O]S hWS OUhEBDOMAS P?[E]
+[37:15] PP?L?HRWM[A \M]P?KO?[S]M?[OS Af]-
+[37:16] E?I? \NDE Ah[OUN A<h]N>h[IKWN]
+[37:17] <MN> <hN>E?[INE <MN> <h]N>AG?[GELOS]
+[37:18] <MN> <hN?>AR?[XAGGEL]O?S <h[N>NOU]-
+[37:19] TE AUW <hN>[LEI]T?OU[RGOS]
+[37:20] \N[E]E?[I T]HROU \N?TAROU?[sW]-
+[37:21] P[E hI]<T?N> TPRONOIA.[
+[37:22] M?[....]ER \N<IH>S: Ef?[
+[37:23] [...]. \N\NSPERMA.[
+[37:24] [...]\MPMONOGENHS?[
+[37:25] [..]\N?T?AU \M?MEN <hM>[PNEU]-
+[37:26] [MA]T?I?K?ON? NE AUW \NS[AR]K?I?-
+[37:27] KON? \N?NE?<Q?N>TPE <MN?> N?ET-
+[37:28] hI<jM> PKAh AfTAMIO N?EU
+[37:29] \NOUTOPOS: \NtMINE [A]UW
+[37:30] OUSXOLH \NtMINE Ah[O]UN AU-
+[37:31] SBW AUW A[2h]2OUN AUMORFH
+[37:32] A<fR>ARXESQAI gE \NgI PEEI
+[37:33] DHMIOURGOS ATAMIO \NOU-
+[37:34] RWME KATA <Tf>hIKWN MEN
+[37:35] KATA PINE \NDE \NNETsO-
+[37:36] OP jIN \NsA<RP> OUMA NsW-
+[37:37] PE \NtMINE PENTA<SR>XRW
+[37:38] \MMA\f \N\NSPERMA \NgI
+[38:9] &(Lines 1--9 lacking)$
+[38:10] [    &`11+-$    ]..[.PW]R?\j?
+[38:11] [   &`10+-$    P]N?O?UTE \NTAROU
+[38:12] [   &`9+-$    ]E?I? ETBE PRWME
+[38:13] [EPD]I?A?B?[OL]O?S \MMEN OUEEI PE
+[38:14] [\NT]E? NAPNOUTE AfSEhW\f A-
+[38:15] [B]AL AUW AfTWRP \NT?P?[L]ATEI-
+[38:16] [A T]H?<RS?> \N\NP?[O]U?LWN A?[UW] Af-
+[38:17] [\RAPW]Q?EI N?[Ef \NT]E?fNOUN?E? \M?-
+[38:18] [MIN \MM[Af ABA]L? <hM> PMA E?-
+[38:19] [<TM>M]E?U <50h[M>50 PSWM]A? <MN> <hN>-
+[38:20] [sEL \N]SA?R?[C fg]A?LE \NGAR \M-
+[38:21] [PRW]M?E \NPNOUTE A[U]W A?PA-
+[38:22] [DAM j]A\f ETBE PEEI A?[f]j?[P]O-
+[38:23] [NEf \N]<h?N>sHRE EU[t gWN]T \N-
+[38:24] [NEUER]HU hAKAI+N \ND?[E Af]M?[OU]-
+[38:25] [OUT] ABEL PEfSAN A?[PDHMI]-
+[38:26] [OURGO]S GAR NIfE AhOU?[N ARAU]
+[38:27] \MP[E]f?PNEUMA A?f?s[WPE]
+[38:28] \Ng?[I] P?MIsE <MN> TAPO?S?TA?S?I?-
+[38:29] A \N\NAGGELOS AUW T<MN>TRW-
+[38:30] ME N?A?UNEM <MN> NAgBOUR M?[\N]
+[38:31] NE<QN?> TPE <MN> NEThI<jM> PKAh
+[38:32] \NPNEUMA <MN> \NSARKIKON
+[38:33] AUW PDIABOLOS NAh<RN> PNOU-
+[38:34] TE ETBE PEEI hANAGGELOS \RE-
+[38:35] PIQUMEI ANsEERE \N\NRWME
+[38:36] AUW AUEI API<TN> ASARC hWS-
+[38:37] TE \NTEPNOUTE EIRE \NOUKATA-
+[38:38] KLUSMOS AUW SXEDON A<fR>
+[38:39] hTHf jE AfSWWNT \MPKOS-
+[39:1] [MOS
+[39:2] &(Lines 1--7 lacking)$
+[39:7] [....].[
+[39:8] [....]T?AN?[
+[39:9] [..]O?S \MMEN?[    &`11+-$    PSU]-
+[39:10] [Z]U?GOS <MN> TSO?[FIA <MN> P\SsH]-
+[39:11] R?E <MN> \NAGGELO?S? M?[\N \NSPER]-
+[39:12] MA: PSUZUGOS \NDE P?T?E?[LEIOS]
+[39:13] AUW? TSOFIA <MN> <IH>S AUW? [\NAGGE]-
+[39:14] LO[S] <M?N> \NSPERMA <hN>hI?[KWN]
+[39:15] NE [\M]PPLHR[W]M?A PD?H?[MI]-
+[39:16] O?U?RG?OS gE [A<fR>hAE]I?BE?S [A]-
+[39:17] PS[U]ZUGOS M\N? [P]P?LHRWM?[A]
+[39:18] AU[W] <I?HS> <MN> [TSOF]I?A <MN?> \N[AG]-
+[39:19] GE?[LO]S? <MN> \NSP?[ER]M?A: P?[T]E?L?[EIOS]
+[39:20] [t EAU] \NTSOFIA ThIK?[WN]
+[39:21] [t EAU] \NTMHE PEAU N?[DE \N]-
+[39:22] [\NSPE]R?M?A? <MN> <IHS> N?A?T?S?[IGH]
+[39:23] [NE <MN>] P?M?ONOGENH[S AUW]
+[39:24] [\NAGGE]L?OS \N\NhAUT <MN?> [\N]-
+[39:25] [SPERMA]T?IKON \N\NShI?[ME]
+[39:26] [<hN>P]L?H?R?[W]MA THROU [NE hO]-
+[39:27] T?A?N? g?E EREsANTSOFI?[A] j?I
+[39:28] \M<PS>SUZUGOS AUW <IHS> <N?f>
+[39:29] jI \MPEXRHSTOS <MN> \N?[S]PER-
+[39:30] MA <MN> \NAGGELOS TOT?[E P]I?-
+[39:31] PLHRWMA \fNAjI \NTSO?FIA
+[39:32] <hN> OUREsE AUW PTH<R[f>] NA-
+[39:33] sWPE <hN> OUhW<TR> AU?[W] <h?N>
+[39:34] OUAPOKATASTASIS <hM> PEEI
+[39:35] \NGAR hANAIWN AUjI \MP-
+[39:36] hOUO AUSOUWNOU \NGAR jE
+[39:37] {2#99}2EUsAN<sf>EIE SEsOOP
+[39:38] {2#99}2\NAT<sf>EIE#99
+[39:39] #99

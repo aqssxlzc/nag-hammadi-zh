@@ -1,0 +1,1191 @@
+# ( codex X ) Marsanes
+# NHC X, ord 43  —  马尔萨内斯
+# 底本：Marcion (Milan Konvicka), NagHammadi.msql, GPL v2
+# 标记：[page:line] 为抄本页码/行；'/' 为行末；'-' 为跨行连写；'?' 为存疑字母；'[...]' 为校补；'<...>' 为缩写。
+
+[1:9] &(9 lines missing)$
+[1:10] [.]I?K?O?[
+[1:11] M\N OUB?[E]K?[E] A?USAU[NE A]U-
+[1:12] gNT\f h\N OUhHT EfT?[O]UBHU
+[1:13] ENSEhASI EN \NTOO?[T]\f
+[1:14] \Nh\MPEQ[A]U: NEN?T?A?[U]j?I
+[1:15] THNE SENAt NEU \M[P]OU
+[1:16] B?E?KE EfSAT\P ETB?[E] OU-
+[1:17] hUPOMONH AUW f?[N]A?-
+[1:18] \RANEXE hHTOU \N[\MPE]
+[1:19] QAU: M\NTRELAAU[E DE \N]-
+[1:20] hHT\N \RLUPEISQA[I AU]W
+[1:21] M\NTREfMEEU[E h\M P]Ef-
+[1:22] hHT jE f\RAP?[...].[
+[1:23] \NgI PNAg \N?E?[I]WT f[gW]-
+[1:24] s\T GAR Aj\M PTHR\f? [AUW]
+[1:25] \ffI \MPOURAUs TH[ROU]
+[1:26] AUW A[fO]UWNh? N?[A]U
+[1:27] ABAL [\M]PEfKEL?[
+[1:28] EN[..] N?E?Tj?W.[
+[2:9] &(9 lines missing)$
+[2:10] [ &+-13$      ]..[
+[2:11] N[...]NTA[....]U \NsAR?[\P]
+[2:12] TM[A]hM\NTsAM\NT DE \N-
+[2:13] SF?RAGIS AhIKWE \MMA?S?
+[2:14] A[PI]T?\N? M\N [P]TAs \NT[E]
+[2:15] G[N]W?SIS M\N P?TAjRO \NT?[A]
+[2:16] N[AP]AUSIS: TsARP ME?[N]
+[2:17] M?[\N T]MAhS\NTE M\N TMA?[h]-
+[2:18] [sAM]TE EUsOOP \N\NKOS-
+[2:19] [MIKO]S? M\N \NhULIKOS: AhI-
+[2:20] T?[AM]E THNE ARAU ATRET\N
+[2:21] A.[... N]ET\NSWMA: AUW
+[2:22] [OU]D?[UNA]MIS \NAISQHTH
+[2:23] [S]N?A?h?.[.] \NNETA\MTAN \M?-
+[2:24] [MA]U AUW \NSE\RTHRI \MMAU
+[2:25] [AP]PAQOS: AUW PMERISMOS
+[2:26] [\MP]T?WME: TM?[A]h?fTOE DE
+[2:27] [M\N T]M?AhtE E[T]\M PSAhRE
+[2:28] [NEEI] ATET\NS[O]UWNOU
+[2:29] [.....]O?.[..\NNO]UTE
+[3:1] f?sOOP M\N\NSA P[
+[3:2] AUW TF[U]S?IS \NN?.[
+[3:3] ETE PEEI [P]E PETPA[
+[3:4] EI \NsAM\NT A?UW Ah[ITA]
+[3:5] ME THNE? AN?[....]W[
+[3:6] h\M PsAM\N[T
+[3:7] hIT\N PEEISN?[EU AhITA]-
+[3:8] ME THN?E AR?[Af jE OUA]
+[3:9] TSWMA? PE? [
+[3:10] [..]E?[
+[3:11] AUW M\N\N?S[A
+[3:12] [.]OU \NhHT[
+[3:13] NIM ET[
+[3:14] NET\N[....] T?[MAhtE]
+[3:15] DE E[TBE T]METAN[OIA \N]-
+[3:16] N?ETsOOP \N?hHT A?UW
+[3:17] ETBE NETOUHh \MP?M?A
+[3:18] ET\MMEU TMAhSOE
+[3:19] DE ETBE NAUTOGEN[NHT]O?S?
+[3:20] ETBE TOUSIA \NASWMA-
+[3:21] TON ETsOOP KATA? ME-
+[3:22] ROS: M\N NETsO?[OP] h\N
+[3:23] TMHE \MPTHR\f A[..].
+[3:24] AOUEPISTHMH M[\N OU]-
+[3:25] WR\j: AUW TMAhSA[sfE]
+[3:26] ETBE TDUNAMIS \N?[AUTO]-
+[3:27] GENHS: ETE PE?[EI PE PMAh]-
+[3:28] sA?M\NT \NTEL?[EIOS
+[3:29] PN?[..].N?.U[
+[4:1] [TMAh]fTOE ETBE POUjE
+[4:2] [EI: M]\N? TSOF[I]A: TMAhsMOU
+[4:3] [NE] D?E ETBE PNOUS ETOEI
+[4:4] [\N]h?AUT [\NTA]hOUWNh ABAL
+[4:5] [jI]N \N?[sAR\P] M\N TOUSIA E-
+[4:6] [TE M\NTES S]W?MA M\N PKOS-
+[4:7] [MOS \NNOH]TOS: TMAhYITE?
+[4:8] [ &`7+-$ ] \NTD?UNAMIS
+[4:9] [TEEI \NTAhO]U?W?[N]h? ABA[L] j[IN]
+[4:10] [\NsAR\P: TMAh]M?HT?E E?T?[BE]
+[4:11] [BARBHLW T]PARQENOS [
+[4:12] [ &`7+-$ \N]TE PAIW?[N:]
+[4:13] [TMAhM\NTOUHE] M\N TM?A?[h]-
+[4:14] [M\NTS]NAU[S EU]s?EjE AP-
+[4:15] [AhO]RATOS P?ET?[E OU]NTEf
+[4:16] s[A]M\NTTE \NDUN?[A]MIS? [\M]-
+[4:17] M[E]U: AUW PI<PNA> ETE M\N-
+[4:18] [T]E?f OUSIA \MMEU EfHP A-
+[4:19] T?sAR\P \NATOUjPAS: TMAh-
+[4:20] M\NTsAMTE E[12S]12sEjE ETBE
+[4:21] PE[T]KARAEIT EMPOUSOU-
+[4:22] W?[WN]\f: AUW TKATARXH \N-
+[4:23] [PET]E NPOUDIAKRINE \M-
+[4:24] [MAf]: ANAK GAR PE \NTAhI\R-
+[4:25] [NOEI] \MPETsOOP MAMH-
+[4:26] [E EI]TE KATA MEROS EITE \M-
+[4:27] [PIPTH]R\f KATA TDIAFORA
+[4:28] [MN [2P]2sWs] jE SEsOOP jIN \N-
+[4:29] [sAR\P h\M P]M?A? THR?[\f] E?TOE[I]
+[5:1] \NAIWNION [2\NgI]2 NENTAhsW-
+[5:2] PE THROU: EITE XWRIS OUSIA
+[5:3] EITE h\N OUSIA: NETOEI \NAT-
+[5:4] jPAU: AUW NAIWN: \NNOU
+[5:5] TE M\N \NAGG?[E]LOS: AUW?
+[5:6] \MYUXH EUh?\N? OUM[\NT]-
+[5:7] BALhHT: AUW \N?h?[\BSW \M]-
+[5:8] YUXH: \NTANT\N A?[NhA]-
+[5:9] PLOUN: AUW M\N\N?[SWS A]-
+[5:10] hOUT?ATOU M?\N? N?[
+[5:11] ARAU: ETI DE [.....TOU]-
+[5:12] SIA THR\S \N?[.....ETT\N]-
+[5:13] TWN ATO?[USIA \NATSWMA]
+[5:14] M\N TATOU[SI]A: L?[OIPON]
+[5:15] DE APjWh?\M THR?[\f OUjE]
+[5:16] EI: M\N TM\NTATMOU \N-
+[5:17] TET\MMEU: AhIDIAKRINE:
+[5:18] AUW AhIPWh AQAH \MP?A?I-
+[5:19] SQHTOS KOSMOS: [2AhISAUNE]2 KAT[A]
+[5:20] MEROS \MPTOPOS THR\f
+[5:21] \NTOUSIA \NATSWMA: AUW
+[5:22] PNOHTOS KOSMOS A[2hI]2-
+[5:23] SOUWN\f [2AhISAUNE]2 h\M PTR[2A]2\RDI-
+[5:24] AKRINE: jE PANTWS PIA?I-
+[5:25] SQHTOS KOS?MO?S f\M[PsA]
+[5:26] ATREfOUjEEI? [TH]R\f [jE]
+[5:27] \MPILO EEIsEj[E APAU]-
+[5:28] TOG?ENHS: W?[
+[5:29] [.....]s?W?P?[E
+[6:1] KAT[A] MEROS \MPMA THRf?
+[6:2] AfI APIT\N PALIN AfI API-
+[6:3] T\N [2ABAL]2 h\M PETE \MPOUjPAf
+[6:4] EM\NTEf OUSIA \MMEU E-
+[6:5] TE? \P<PNA?> [P]E: PEEI ETsO-
+[6:6] [OP h]A?TO?Uh?H THROU EfPHh
+[6:7] [Aj\N PA]UTOGENNHTOS \N-
+[6:8] [NOUT]E: PEEI EU\NTEf
+[6:9] [OUSIA] \MMEU fMOUs[2T]2 \M-
+[6:10] [......] A?UW fsO?O?P? \M-
+[6:11] [......AU]W EfT\NTA?N?[T]
+[6:12] [ &`8+-$  ] A?UW ABAL .[
+[6:13] [ &`10+-$   ]EUPWR\j
+[6:14] [......]Wh?[.]. AhIsW[PE]
+[6:15] [....]. \NhAh Afg?AL?\P ABA?[L]
+[6:16] jE? AfTOUjE OUMHs?[E]
+[6:17] M\N\NSA NEEI DE THROU
+[6:18] EIsINE \NSA TM\NT\RRO
+[6:19] \MPA TsAMTE \MgAM EM\N-
+[6:20] TES hOUEITE \MMEU: ABAL
+[6:21] TON AfOUWNh ABAL AUW
+[6:22] Af\RENERGEI: AMOUh \M-
+[6:23] PMA THR\f h\N TEfgAM: AUW
+[6:24] Es TE QE NATOUjPAU AhOU-
+[6:25] [s]WPE ENPOUjPAU: AUW
+[6:26] [E]s? NE? [\N]D?IAFORA \NNAI-
+[6:27] [WN: AU]W NETE \MPOUjPAU
+[6:28] [EUsOOP] \NOUHR: AUW h\N EU-
+[6:29] [EUs\BBEIA]E?IT ANOUERH?U
+[7:1] \NTARIhATThT SA NEEI A-
+[7:2] hI\MME jE \NTAf\RENERGI?
+[7:3] ABAL h\N OUKARWf: fsOO[P]
+[7:4] jIN \NsAR\P/ \NNETsOOP
+[7:5] MAMHE ET?H?P? APETsO-
+[7:6] OP: KEOUEE?[I?] PE EfsOO[P]
+[7:7] jIN \NsAR\P EfHP A[P]ET\R?-
+[7:8] ENERGEI: \MPETK?[ARA]EIT?
+[7:9] AUW PKARWf \M?[
+[7:10] \NSWf f\RENERG?[EI: hO]
+[7:11] SON GAR PEE?I? .[
+[7:12] PH \RE[NERGEI ABAL h\M]
+[7:13] PKAR[Wf ETHP APATOU]
+[7:14] jPAf h\N? [NA]I?W[N AUW jIN]
+[7:15] \NsAR\P M\NTEf O?[USIA]
+[7:16] \MMEU: TENERGEIA D?E \M-
+[7:17] PH [2PE]2 PA TsAM\NTE \ND?UN[A]-
+[7:18] MIS PATOUjPAf hATE?[hH]
+[7:19] \MPAIWN: EM\NTEf OU?[SIA]
+[7:20] \MMEU: PjISE DE \MPKA-
+[7:21] RWf \MPETKARAEIT: OUN
+[7:22] gAM ANEU ARAf: \NgI PjI-
+[7:23] SE \NTENERGEIA \MPA TsA-
+[7:24] M\NTTE \NgAM: AUW PE-
+[7:25] TsOOP ETK?A?R?A?EIT [ET\M]-
+[7:26] PSAhRE \NTP?[E
+[7:27] AfOUWNh AB?[AL \MPA TsA]-
+[7:28] M\NTE \Ng?[AM PsAR\P \NTE]-
+[7:29] LEIOS: \NTA?[REf
+[8:1] ANDUNAMIS AUTELHL
+[8:2] AhOUjWK ABAL: [2\NgI]2 NETsOOP
+[8:3] \NhRHI+ \NhHT M\N PKESEE
+[8:4] PE THR\f: AUW AhOUSMOU
+[8:5] THROU AP?[A] TsAMTE \NgAM
+[8:6] \NOUEEI OUEEI: ETE PEEI
+[8:7] PE [P]sAR\P \NTELEIOS: EU-
+[8:8] [SMOU AR]Af h\N OUTOUBO: PMA
+[8:9] [THR\f] E?USMOU APjAEIS P[H]
+[8:10] [ETsOOP] h?ATEhH \MPTHR\f
+[8:11] [...PA T]s?A?MTE \NgAM: M
+[8:12] [ &`11+-$    ]NOUs\M?-
+[8:13] [sE &`10+-$   ] h?WWT
+[8:14] [AUW tNAOU]W?h [AN] A?TOOT
+[8:15] [EEIsI]NE jE PW?S? Ah?O?UKA-
+[8:16] RWOU: tNA\RNOEI \NOUDU-
+[8:17] N?AMIS EU\NTHEIS \MME?[U]
+[8:18] [h\N] OUTAEIO: TMAhsAMTE
+[8:19] [\N]gAM \NTE PA TsAMTE \N-
+[8:20] gAM: EAS\RNOEI \M\MAf: [3AUW]3
+[8:21] PAjES NHEI jE KARWK:
+[8:22] sINA jE NEK\MME \NKPWT
+[8:23] \NKE?I? AhRHI+ sARAEI: ALLA
+[8:24] ER?INOEI \MPEEI jE NEfKA-
+[8:25] [RAE]I?T: \NKfI \MPNOHMA:
+[8:26] [TDUNAMIS G]AR SMHN ABAL
+[8:27] [ARAI ESjI M]A?EIT hHT: AhO[UN]
+[8:28] [APAIWN ETE B]ARBHLW TE?
+[8:29] [TPARQENOS] \N?hAUT:
+[9:1] ETBE PEEI ASsWPE \N-
+[9:2] hAUT: \NgI TPARQENOS:
+[9:3] jE ASPWR\j AFAUT ASWhE?
+[9:4] A?RET[12\S]12 \MPEfBAL \NgI TE?-
+[9:5] G?NWSIS: hWS ESHP ARAf?
+[9:6] TETsOOP DE TENTAhs[I]
+[9:7] NE OU[2N]2TES \MMEU \NQE E-
+[9:8] OUNTEf \MMEU \NgI PA? [TsAM]-
+[9:9] TE \NgAM: AS\RANAXW?[REI]
+[9:10] \NTOOTOU \NTEE?[IgAM]
+[9:11] S\NTE: ESsOO?P? [\MPBAL]
+[9:12] [\M]P?INAg ESN?[ &`7+-$ E]-
+[9:13] T\MPSAhRE \N?[
+[9:14] OS ETKARAEI?[T EU\NTEf]
+[9:15] \MMEU \NTEE[I]EN[TOLH]
+[9:16] [A]TREfKARWf: TEf[G]N?W?-
+[9:17] [S]I?S MN\L TEfhUPOST[AS]I?S
+[9:18] M?\N TEfENERGEIA N?[EEI]-
+[9:19] NE \NTASjOOU \Ng?I? T?[DU]-
+[9:20] NAMIS \MPA TsAMT[E \N]-
+[9:21] gAM: [2jE]2 ANAN THR\N AN[\RA]-
+[9:22] NAXWRI NEN: Ah\N?[sW]-
+[9:23] PE ENKARAE[IT AUW \N]-
+[9:24] TAR\NSOUW?N?[\f ETE PEEI PE]
+[9:25] PA? TsAM[TE \NgAM Ah\N]-
+[9:26] P?AhT\N Ah\N?[.....Ah\N]-
+[9:27] [S]MOU ARA?f?[
+[9:28] AjWN N?[
+[9:29] A?BAL: P?[......PE<PNA>]
+[10:1] \NAhORATON AfPWT AhRH-
+[10:2] I+ APEfTOPOS: APMA THR\f?
+[10:3] gWL\P ABAL: APMA THR\f BW?[L]
+[10:4] ABAL: sA[2NT]2fMEETE APSA[hRE]
+[10:5] P?ALIN AfI ABAL AfTREPM[A]
+[10:6] [T]HR\f \R OUAEIN: AUW APMA
+[10:7] [TH]R\f R OUA?EIN: AUW AUt NH-
+[10:8] [T\N \M]POUWN \NsAM\NT \M-
+[10:9] [PE<PNA>] \N?TDUNAMIS \MPE?-
+[10:10] [TE OUNT]Ef \MMEU \NTsA-
+[10:11] [MTE \NgAM: OU]MAKARION P[E]
+[10:12] [......PA]jEf jE W NH?
+[10:13] [ETsOOP h\N N]EEIMA: hAY
+[10:14] [ATREK]\R?[NO]EI \NNETjASI
+[10:15] A?N?[E]EI: AUW \NKjOOU \N\N-
+[10:16] DU[N]A?MIS: jE KNAsWP[E]
+[10:17] E[KSA]T\P \NTE NETSAT\P
+[10:18] [ANh]A?E?EU \NNEOUAEIs
+[10:19] [EfP]HT APSAhRE \NgI P/E<PNA>
+[10:20] \N?AhORATON: AUW \NTWT\N
+[10:21] [hWT]T?HNE PWT N\MMEf
+[10:22] [APSAhR]E: EU\NTHT\N \M-
+[10:23] [MEU \MP]N?Ag \NKLAM ET
+[10:24] [......] h\M PEhOOU DE
+[10:25] [ &`8+-$  ]NANEUE?
+[10:26] [ &`8+-$  ]PWT APSA?h?-
+[10:27] [RE....A]U?W NAISQH-
+[10:28] [TOS.....OU]A?Nh ABA[L]
+[10:29] [ &`10+-$   ] AUW SE
+[13:14] &(14 lines missing)$
+[13:15] TNO?HS?[IS] Efs[O]OP \N?sA
+[13:16] ANHhE EM?[\N]TEf [O]USIA \M-
+[13:17] [M]EU \MP?[E]T?sOO?P ETKA-
+[13:18] [RAE]I?T? PET?s?OOP jIN \NsA-
+[13:19] [R\P ETE M]\NTE?[f] OUSIA \MME?[U]
+[13:20] [ &`9+-$   ] MEROS \N[
+[13:21] [ &`7+-$ A]T?PWs?E: NE?[
+[13:22] [.....]MEEUE A?B?[AL] \NOU[
+[13:23] [....].MAh.[....].E P[
+[13:24] [......]..B?[...MA]hY[I]-
+[13:25] [TE &`10+-$   ] G?AR?
+[13:26] [ &`13+-$      ]OS
+[13:27] &(3 lines missing)$
+[14:14] &(14 lines missing)$
+[14:15] [.].h.[...]..[.N]EEIs?[O]O?[P]
+[14:16] h\N NE[A]IWN [NE]EI \NTAhO?[U]
+[14:17] jPAU E?UKW?[E] \MMAEI A?h?[I]-
+[14:18] sWPE: h\N NE?[T]E \MPO?[UjPAU]
+[14:19] ALLA NEEIs?[O]OP h\M? P?[NAg]
+[14:20] \N?AIWN EEI?[..]...[
+[14:21] [.]Af: AUW NE?[
+[14:22] [T]sAM?T?E \NDUNA[MIS
+[14:23] P?ETE? [OUNT]Ef \MM?[EU \N]-
+[14:24] T?sA?[MTE \Ng]AM: T[sAMTE \N]-
+[14:25] D?U[NAMIS
+[14:26] M\N? [
+[14:27] &(3 lines missing)$
+[15:1] [.P]E?TKARAEIT M\N? PA?
+[15:2] [Ts]AMNTE \NgAM [
+[15:3] [. P]ET[12E]12 M\NTEf PNO?[H \MMEU]
+[15:4] [Ah]\NW?[h]E ARET\N? [
+[15:5] [......].A h\M P?[
+[15:6] &(6 lines missing)$
+[15:7] [ &`7+-$ ].[
+[15:8] [.A]h?\N?E?I AhOUN [
+[15:9] [..] \M?PNOH? [
+[15:10] &(+-15 lines missing)$
+[16:1] [ETE] M\NTEf PNO?H \MM[EU]
+[16:2] [AUW fs]OOP h\N OUM\NT[
+[16:3] [....TH]R?\f: AUW AhINEU
+[16:4] [ &`8+-$  ]T\f ATN[A]g \N?
+[16:5] [ &`7+-$ ] AUSOU[WW]N[\f
+[16:6] &(6 lines missing)$
+[16:12] [ &`7+-$ ]ES ARH?j?[
+[16:13] [ &`11+-$    ] AUW Ah[I
+[16:14] [ &`11+-$    ] OU[12A]12E?E[T
+[16:15] &(15 lines missing)$
+[17:1] [ &`11+-$    \R]ENERGI
+[17:2] [....] ETBE EU? [A]N GNWS?I?[S]
+[17:3] [.....]ATS?A?U?NE? AUW [
+[17:4] [ &`7+-$ ] f\RKINDUNE?[UE]
+[17:5] [......A]TR?Efs?W?PE
+[17:6] &(1 line missing)$
+[17:7] [ &`10+-$   ]E.E?.[
+[17:8] [ &`9+-$   A]UW .[
+[17:9] [ &`10+-$   ] ETBE?
+[17:10] [ &`9+-$   ]. h\N [
+[17:11] [ &`11+-$    ]\M?[
+[17:12] &(3 lines missing)$
+[17:15] [ &`7+-$ ] N?H ET\M?MAU
+[17:16] [.....hA]Y DE ATREOU
+[17:17] [ &`8+-$  ] M\NTEf EINE
+[17:18] [ &`9+-$   ]N? AP?IOUEEI
+[17:19] [ &`9+-$   ]s[O]OP hATE-
+[17:20] [hH &`8+-$  ] [12P]12MEEUE E?[
+[17:21] [ &`8+-$  jI]N \NsAR\P?
+[17:22] [ &`11+-$    ]PETE M.
+[17:23] [ &`10+-$   ]H?U AB?[AL]
+[17:24] [ &`13+-$      ]EIE[
+[17:25] [ &+-14$       ]ESj[
+[17:26] [ &`14+-$       ].SO?[
+[17:27] &(3 lines missing)$
+[18:1] NEEI A?[
+[18:2] NEU A[...] h\M? Y?I?T?[E...QE]-
+[18:3] [B]D?OMAS? \NKOSMO?[S
+[18:4] [O]U h\N OUhOOU \N?[
+[18:5] sA? A?NHhE: E[
+[18:6] [.....].[
+[18:7] [...]\NhH[
+[18:8] [...]MAA[
+[18:9] [...]R?OU[
+[18:10] [....]TB?[
+[18:11] &(3 lines missing)$
+[18:14] .EP?[.] A?UW .[....M\N\N]-
+[18:15] SA hAh \NRAM[PE...\N]-
+[18:16] TARINEU AP[IWT AhISOU]-
+[18:17] WN\f AUW A?[
+[18:18] hAh \N.[
+[18:19] MERIK?ON? [
+[18:20] sA ANHh[E
+[18:21] \N\NhUL?[IKOS
+[18:22] [\N]K?OSM[IKOS
+[18:23] P?SAh[RE
+[18:24] [L]OIP?[ON
+[18:25] \N?TO?[
+[18:26] [.].[
+[18:27] &(3 lines missing)$
+[19:12] &(12 lines missing)$
+[19:13] [ &`7+-$ ].E Ef[
+[19:14] [......]E OUN.[
+[19:15] [....A]BAL h\N N[
+[19:16] [....A]hOUN AN[E]T\R[
+[19:17] [......]HTOU AhOUN [
+[19:18] [......] E?RIONOMAZE
+[19:19] [\MMAU AU]W? TOUONO?M?[A]-
+[19:20] [SIA ERI M]\N?TR[12E]12 OU [12E]12 ET?[TH]-
+[19:21] [NE jE TET]\N?gAj\B AT?[OU]
+[19:22] [......]M?\N TOUhUPO[S]-
+[19:23] [TASIS: LOI]PO[N] DE hO?[TAN]
+[19:24] [ &`10+-$   ].M[
+[19:25] [ &`11+-$    ]..[
+[19:26] &(+-4 lines missing)$
+[20:12] &(12 lines missing)$
+[20:13] [...].[.AN.[
+[20:14] [...] EQHP [
+[20:15] [..T]M?AhsAM[TE \NDUNA]-
+[20:16] MIS? TM\NTAP?[E DE \MMA]-
+[20:17] K?AR?IOS ASjOO[S
+[20:18] h\N NEEI M\N[
+[20:19] \NgI TETE M[\NTES
+[20:20] M\N EAU GAR? [
+[20:21] [O]UDE PETE? [
+[20:22] KAIGAR PET?[E
+[20:23] [\M]MEU OUP?[
+[20:24] [..] G?AR [
+[20:25] [..]..[
+[20:26] &(+-4 lines missing)$
+[21:12] &(+-12 lines missing)$
+[21:13] [ &`11+-$    ]K?O[
+[21:14] [ &`7+-$ ]M?\N \NZW?[DION
+[21:15] [......]M\N \N.[
+[21:16] [ &`7+-$ ]O M\N? ..[
+[21:17] [......E]TE M[\N]T?O[U
+[21:18] [ &`7+-$ ].jPO A?[
+[21:19] [.....KU]L?ISIS O[
+[21:20] [ &`7+-$ ]YUXH D[E..].
+[21:21] [.....]...\MMEU....
+[21:22] [....S]WMA \NTEEIM\N?[T]
+[21:23] [.....]YUXH \NTPE?
+[21:24] [....\M]PKWTE [
+[21:25] [....]SXHMA E[
+[21:26] [....].H? EfOEI \N?[
+[21:27] &(+-13 lines missing)$
+[22:12] &(+-12 lines missing)$
+[22:13] [..]N?O?[
+[22:14] [...]EUMA?[
+[22:15] [....]NETE [
+[22:16] [..]D?E \MMEU [
+[22:17] [..]AU: .ET?\P?[
+[22:18] [..]EU \MPS[
+[22:19] [..\NE]INE TH[ROU
+[22:20] .[..]E ARAU: [
+[22:21] \N?SMAT THR[O]U [
+[22:22] [SX]HMA hWSTE AT?[ROU
+[22:23] [\NS]E?sWPE \N\N[
+[22:24] [..OU]A?E?ETOU M.[
+[22:25] [.....] M\N \NDA[
+[22:26] [.....] \NZWWN [
+[22:27] [......]E?IE M\N T[
+[22:28] &(+-2 lines missing)$
+[25:1] [....]. \MMEU: ALLA NOU-
+[25:2] [D]UNAMIS ETE \NAGGELO[S]
+[25:3] N?E EUOEI \MMORFH \N-
+[25:4] QHRION AUW \NZWON:
+[25:5] hAEI?N?E \NhHTOU EUsO[OP \N]-
+[25:6] [hAh] \N?SMAT: AU[W] PARA-
+[25:7] [FU]S?IS OUNTOU hNh?[
+[25:8] [\MME]U? ANOUREN: ETh[
+[25:9] [....] SE[PAR]\j? AUW [
+[25:10] [....]AE[..K]AT?A P[
+[25:11] [..A]UW .[...] \N?SM?[AT
+[25:12] [....] NEEI? D?E ETs[O]O?[P]
+[25:13] [\NEI]NE [12\NTESMH]12 KATA PMAhsA?-
+[25:14] [M]\N?[T]: ABAL h\N [2T]2OUSIA [NE]
+[25:15] [A]UW ETBE NEEI: SER[W]-
+[25:16] sE \NgI NEEI THROU
+[25:17] EAh\NsEjE ARAU P[EEI]
+[25:18] PWR\j GAR sAfsWP?[E]
+[25:19] AN \NNEEIMA: KATA [QE]
+[25:20] \NTAh\NjOOS jIN \N?[sA]-
+[25:21] [R]\P: PLHN TYUXH O?[UN]
+[25:22] [T]ES hWWS AN \MMEU [2\N]2
+[25:23] [2hEN]2SX?HMA E[2U]2s\BB?[EIA]
+[25:24] [EI]T? EfsOOP DE [h\M]
+[25:25] [PI]S?MAT \N?gI PSX[HMA]
+[25:26] [\N]TYUXH TENTAh[sW]-
+[25:27] P?E OUAEET\S: P?[SXH]-
+[25:28] MA DE OE[I \MPMAhSNEU]
+[26:1] \MMEROS \NSFAIR?[IKON]
+[26:2] EREPsAR\P OUHh \NSW[f]
+[26:3] <E?HIOU>: \NTYUXH \NjP[O]
+[26:4] O?UAEET\S: <AEHIOUW>
+[26:5] [P]MAhSNEU \NSXHMA:
+[26:6] <EHIOU?> ABAL hIT\N N?[A]
+[26:7] [TS]MH S\NTE PsAR[\P E]-
+[26:8] [fO]UHh \NSWOU PE [
+[26:9] [...]ON: AU[W P]I?h[
+[26:10] [..]O?U P[...]EEI?[
+[26:11] [..]T?\NN?[...]OU h?\N? [
+[26:12] [.]E \MPOUAEIN sW?[P]
+[26:13] [AR]WT\N \NTET\NjI \M?[PE]-
+[26:14] [S]PERMA \NATTEKO [\N]-
+[26:15] [TE]T?\Nt KARPOS: AUW
+[26:16] [\NTE]T?[\N]T\MsWPE ERE-
+[26:17] [T]\N?HP ANETE NOUT\N
+[26:18] [AL]LA \MME jE NETjASI
+[26:19] [SE]s?OOP h\N NETE OUN-
+[26:20] [TOU] SMH \MMEU: AUW NA?
+[26:21] [TS]MH S\NTE ETsOOP
+[26:22] [\NN]A?hR\N NEEI: \NBRA-
+[26:23] [XU D]E? SEgAj\f: AUW \N
+[26:24] [....]O?OU S?E?sOOP? [
+[26:25] [..]. hITOOTO?[U]: NET[
+[26:26] [...]E? EUh\N TMHTE [
+[26:27] [......]..\NSMH \NTE?
+[26:28] [\NhHMIFWN]ON SEjA-
+[27:1] SI ANETE M\NTOU SMH
+[27:2] \MMEU: NETKHB DE SEj[A]-
+[27:3] SI ANA TPEsE \NSMH E-
+[27:4] MAUs\BBIE: \NDASU DE
+[27:5] SESAT\P A\MYILON N?[E]-
+[27:6] EI EM\NTOU SMH \MM?[EU]
+[27:7] NETh\N TMHTE DE NAs?[AP]
+[27:8] POUgLAML\M ETOU\N?[hH]
+[27:9] T\f: SEOEI \NTASAUN?[E \N]-
+[27:10] NETNANOUOU: S?E?[gL\M]
+[27:11] LAM\NT DE ANETh[\N TMH]-
+[27:12] TE ETgAj\B: KATA EI[NE]
+[27:13] [2SEsOOP]2 \NTONOM[2A]2SIA \N\NN?[OU]
+[27:14] TE M\N \NAGGELOS: O?[UXO]-
+[27:15] TI EUTEhTWh ANOUE?[RHU]
+[27:16] KATA SMAT NIM: AL?[LA]
+[27:17] MONON EOUN?[T]EU [\M]-
+[27:18] MEU \NNOUERGASIA [E]-
+[27:19] NANOUS: \MPESsW?[PE]
+[27:20] ATREPOU[2OU]2WsE g?W?[LP]
+[27:21] ABAL: M\NSWTE A\R N?[ABI]
+[27:22] \NK\RTOLMA ATREK?[\R?]
+[27:23] XRASQAI \MPNAB?[I: t]-
+[27:24] jOU DE NEK E?[TBE PsA]-
+[27:25] M\NT \NS?[XHMA
+[27:26] \NTE TYU[XH: PMAhsA]
+[27:27] M\NT \N[SXHMA \NTYUXH]
+[27:28] sOO?P? [
+[28:1] OUSFAIRIKON PE EfOU-
+[28:2] Hh \NSWf: hIT\N NETE OUN
+[28:3] S?MH \MMAU \NhAPLOUN:
+[28:4] \E\E\E: III OOO UUU WWW
+[28:5] N?A TSMH S\NTE NEUsO-
+[28:6] OP \Nh\NhAEINE: AI AU:
+[28:7] [E]I EU: HU: OU: WU: OI HI:
+[28:8] [U]I WI: AUEI: EUHU: OIOU
+[28:9] [GG]G?: GGG: GGG: AIAU
+[28:10] [EIEU]: HU: OIOU: WU: GGG:
+[28:11] [GGG]: AUEIEU: OIOU: HU:
+[28:12] [\N]S\P sAM\NT \NNOUYU-
+[28:13] X?H \NhAUT PMAhsAM\NT
+[28:14] \N?SXHMA OUSFAIRIKON
+[28:15] [PE] PMAhSNEU \NSXH-
+[28:16] [M]A EfOUHh \NSWf OUN?-
+[28:17] [TE]f? SM?H S\NTE: TYUXH?
+[28:18] [\N]hAUT PESMAhsAM\NT
+[28:19] [\N]S?XHMA: hIT\N NETE OUN-
+[28:20] [TOU S]MH ETOEI \NhAPLOUN
+[28:21] [AA]A: EEE: HHH: III: OOO:
+[28:22] [U]UU: WWW: WWW: WWW
+[28:23] [AUW] PEEISXHMA s\BB[3I]3
+[28:24] [EIAEIT A]PsAR\P: SE-
+[28:25] [T\NTAN]\T? DE ANOUE-
+[28:26] [RHU AUW SE]EIRE \Nh\N
+[28:27] [SMH \MPROX]EIRON \N-
+[28:28] [TEEIhE: AEH]O?W?: AUW A-
+[29:1] BAL hITOO?T?OU \NNA TSMH
+[29:2] S\NTE: TEEIhE AN PMAh?-
+[29:3] fTAU AUW PMAhtOU:
+[29:4] ETBHTOU \MPOUKAAU A?-
+[29:5] gWLP ABAL \MPMA TH?[R\f]
+[29:6] ALLA MONON? NETOUA[Nh]
+[29:7] ABAL AhOUTSEBE THN?[E]
+[29:8] ARAU ATRET\N\RNOEI [\M]-
+[29:9] MAU jEKASE hWOU E?[UA]-
+[29:10] sINE \NSEgINE: jE [NIM]
+[29:11] NE THROU: H ABAL? [hITO]-
+[29:12] [2O]2TOU OUAEETOU OU?[
+[29:13] H ABAL hIT\N NOUER?[HU]
+[29:14] H AOUWNh ABAL \Nh\NT?[As]
+[29:15] EAUTAsOU jIN \NsAR?[\P]
+[29:16] H N\MM?O?U OUAEET?[OU: H]
+[29:17] M\N NOUERHU: O?ION [EU]-
+[29:18] sOOP M\N NOUERH[U h\N]
+[29:19] OUSMH: EITE KATA M?[E]-
+[29:20] ROS EITE KATA EI?N?[E: SE]-
+[29:21] OUAh SAhNE \MMAU [A]-
+[29:22] \RhUPOTASSE H POU[ME]-
+[29:23] ROS fOEI \NjPO: AUW? [KA]-
+[29:24] TA EINE: H hIT?\N? [\MMA]-
+[29:25] KRON: H AB?[AL hITOOTOU]
+[29:26] \NNA PX?[RONOS SNEU: H]
+[29:27] ABAL hIT?\N? [\NBRAXU E]-
+[29:28] TSAB\K: P?[
+[29:29] NA?[
+[30:1] H NETjASI H NETh\N
+[30:2] TMHTE H NETgAj\B
+[30:3] [A]UW [2\N]2SUMFWNON SE-
+[30:4] sOOP M\N NETE OUN-
+[30:5] [T]OU SMH: AUW KATA ME-
+[30:6] [R]OS SEOU[A]h? S?AhNE NEU
+[30:7] [A]UW SEhUPOTASSE:
+[30:8] [S]EsOOP \N[2T]2ONOMASIA
+[30:9] [\N]\N?AGGELOS: AUW
+[30:10] [\NS]UMFWNON SEsO-
+[30:11] [OP h]ARI hARAU OUAEETOU
+[30:12] [AU]W EUs\BB[3I]3EIAEIT [3f\R-
+[30:13] [hU]P?OTASSE AUW]3 [2SE]2\RhU-
+[30:14] [P]OTASSE \N\NNOUTE
+[30:15] [E]QHP: ABAL hI?TOOT\f \N-
+[30:16] [\NO]U?sgAAgE? M\N OU-
+[30:17] [M]\N?TOUAhEIHT: M\N OU-
+[30:18] [K]A?RWf M\N OUhORMH:
+[30:19] [SE\R]KALEI \NNA TPEsE \N?-
+[30:20] [SM]H?: NEEI THROU SE\R
+[30:21] [hUPO]T?ASSE \MMAU \NNOU-
+[30:22] [SM]H? \NOUWT: OION MO-
+[30:23] [NO]N NETKHB \NATsI-
+[30:24] [BE EU]sOOP [12h]12N NA TPE-
+[30:25] [sE \NSM]H: \NDASU DE
+[30:26] [M\N \MYIL]O?N M\N NE-
+[30:27] [Th\N TMHTE SE]sOOP
+[30:28] [\NNETE M\NT]O?U SMH: PA-
+[30:29] [LIN ... SE]gL\MLAM\NT?
+[30:30] [M\N NOUERHU: AU]W? S?EPAR\j
+[31:1] ANOUERH?[U] SEOUEh S?Ah-
+[31:2] NE jE \MMAU AUW SEhU-
+[31:3] POTASSE: EUsOOP DE? [\N]-
+[31:4] ONOMASIA \NATSAUNE
+[31:5] SEsWPE DE \NOUEEI H?
+[31:6] SNEU H sAM\NT: H f[TAU]
+[31:7] H tOU: H [S]A?U sAhRHI?+ [A]-
+[31:8] SAs\f EOUNTOU SMH [\N]-
+[31:9] [hAP]L?OUN [2M\N]2 NEEI ETE OU[NTOU]
+[31:10] [SM]H S\NT?[E] \N?. PMA [\MPM\NT]-
+[31:11] S?A?sf E[T\RSU]MF[WNI: h\N]
+[31:12] \N?sAR\P \NREN h\N?[hAEI]-
+[31:13] NE: SEg[Aj]\B: AUW N[EEI]
+[31:14] hWS EM?[\N]T?OU OUSIA [\M]-
+[31:15] [M]EU H E?[UO]EI \NEINE [\N]-
+[31:16] [T]OUSIA [H] E?U?PWR[\j A]-
+[31:17] TFUSIS [\M]P?NO?US? [TH E]-
+[31:18] TE QAU[T TE] E?Th\N TM[HTE]
+[31:19] AUW EK?E?[I]N?E AhOUN? [\N]-
+[31:20] NEtNE \NNOUER[HU M\N]
+[31:21] NETE OUNTOU SMH [M\N]
+[31:22] NET\RSUMFWNI h\N?[hA]-
+[31:23] EINE MEN: <BAGAD?[A]Z?[AQA>]
+[31:24] <BEGEDEZ?[E]Q?E?> [<BHGHDH>
+[31:25] Z<HQH>: B?[<IGIDIZIQI>: <BOGO>]
+[31:26] D<OZOQO?> [<BUGUDUZUQU>]
+[31:27] B<WGWDW?[ZWQW>: AUW]
+[31:28] PKESE[EPE
+[31:29] <BA[BEBHBIBOBUBW>:]
+[32:1] PEKESEEPE D?E EUsOOP
+[32:2] h\N OUs\BBIE: A<BEBHBI>
+[32:3] [<B]OB> jEKASE EKNASAU-
+[32:4] [h]OU: AUW NKPWR\j A\N
+[32:5] [A]GGELOS AUW OUN h\N
+[32:6] [A]POTEL?E?S?T?IKON N?A-
+[32:7] s?WPE TE[h]O?UEITE MEN
+[32:8] [E]TNANOUS O?UABAL h\M
+[32:9] [Ps]A?M\NT TE: SP[...]E?
+[32:10] [...].\R XR?E?I?[A] \MP.[
+[32:11] [.....]A[...]AhTE[
+[32:12] [....] NOUSX?HMA: [2T]2DU
+[32:13] [AS] DE M\N TM?ONAS SE-
+[32:14] [T]\N?TWN EN [\NL]AAUE: AL-
+[32:15] [L]A? EUsOO[P \N]hOUEI
+[32:16] [TE] T?DUAS? [ME]N ESP?[A]-
+[32:17] [R\j] S?P?A?R\j? [AT]M?ONAS A?[U]-
+[32:18] [W S]HP? AQ[UP]O?STASIS?
+[32:19] [P]E?fTAU D[E Af]jI STOI-
+[32:20] [XEI]O?N: AU[2W]2 PMAhtOU
+[32:21] [Af]jI \MPTWT: PMAh-
+[32:22] [SA]U AfjWK ABAL: hITO-
+[32:23] [OT]\f? OUAEET\f: PMAh-
+[32:24] [SAs\f D]E Af?jI SAAEIE:
+[32:25] [AUW PMAh]s?MOUN Af-
+[32:26] [jI &`8+-$  ]RHU A
+[32:27] [ &`9+-$   S]\B?TWT:
+[32:28] [ &`10+-$   ]T? fTA
+[32:29] [ &`10+-$   ]OUhOUO:
+[33:1] A?UW PM[Ah]M?H?T? A[fgALP]
+[33:2] PMA THR\f ABAL: P[MAh]-
+[33:3] M\NTOUH DE M\N PM?[Ah]-
+[33:4] M[\NTS]NA?US AUjIOO[R
+[33:5] [..]NAP[..] EM[\N]TO?[U...\MM]
+[33:6] [E]U fjA[SI....]PM[
+[33:7] [S]Asf E[TE...]TEf? [
+[33:8] [...] \MM?[EU
+[33:9] &(1 line missing)$
+[33:10] [.].[
+[33:11] MEU[
+[33:12] A?B?AL h[\N
+[33:13] [...]N.[
+[33:14] [.]LOS[
+[33:15] [R]E?N \M[
+[33:16] OT\f [
+[33:17] E?RHT j?[E...]AIR[...\R]
+[33:18] ARXESQ?[AI A]\RAP?[OXW]
+[33:19] RI[2ZE]2 \MMAU: ABAL h[ITOO]-
+[33:20] T\f \NNOUMAEI?N? [M\N]
+[33:21] OUSTIGMH: \MPE?[Tt]-
+[33:22] TWN M\N PETOEI \N?[jA]-
+[33:23] jE: TEEI? [TE] QE? [
+[33:24] \NTOUSIA? [
+[33:25] BAL NE[
+[33:26] \N\NSTO[IXION
+[33:27] DE h\N O?[U
+[34:1] [OUA]AB H KA?TA OUhW-
+[34:2] [T\P] Ef[12s]12OOP hARIhARA[2f]2:
+[34:3] [AU]W E[2U]2sOOP sA? NOU
+[34:4] [ERH]U h\N OUjPO H? [h\N] OU-
+[34:5] [MES]T?OU [AU]W? KAT?[A
+[34:6] [...]jP[O....]M\NTEU
+[34:7] [...].[......]W: NEE?[I
+[34:8] [ &`10+-$   ]E?U.[
+[34:9] &(2 lines missing)$
+[34:11] [ &`12+-$     ]MA
+[34:12] [ &`10+-$   ]OUAT
+[34:13] [ &`10+-$   ]sO[
+[34:14] [ &`11+-$    ]TON[
+[34:15] [ &`10+-$   ]E?LOS .[
+[34:16] [ &`10+-$    ]EU \M[
+[34:17] [.....]N[.....].[.].E[
+[34:18] [...O]UEEI? [..E]f?jOU \M-
+[34:19] [PAI]NIGMA? O?[I]ON \NhRH-
+[34:20] [I+ h\M P]A?ISQHTOS KOSMOS
+[34:21] [Efs]OOP \NgI P\RPEEI
+[34:22] [ETEI]RE \NSAs\f \NsE \M-
+[34:23] [MAhE] AUW OUEI[2E]2RO Ef
+[34:24] [......]..[.]P?: \NhRHI+
+[34:25] [......sA A]N?HhE EU
+[34:26] [ &`9+-$   ]sAM\NT
+[34:27] [ &`9+-$   ] APfTAU
+[34:28] [ &`7+-$ SF]R?AGIS \N
+[34:29] [ &`10+-$   ]\N?KLOOLE:
+[35:1] [M\N M]MOUEIH: M\N NEI-
+[35:2] [NE \N\N]SMAT \MMOULh
+[35:3] [M\N] h\NEINE \NSMARAGD-
+[35:4] [INOS] PKESEEPE tNA-
+[35:5] [TS]EBA[K] ARAU: PEEI PE
+[35:6] [P]jPO [\N\N]REN: TETE \M[POU]
+[35:7] jPAS [......]..[.jIN \N]-
+[35:8] s?AR\P [
+[35:9] &(2 lines missing)$
+[35:11] [.].H[
+[35:12] [.]\M?M.[
+[35:13] [.].sA?[
+[35:14] [.]sO[
+[35:15] ETBE[
+[35:16] T?AhE[
+[35:17] DE [.....]s?A?...[
+[35:18] SAP hW?[S Ef]A?T\P hWS
+[35:19] EfsHs h?WS Efg[Aj\B:]
+[35:20] fsOOP DE \NgI PL[OGOS]
+[35:21] NR\MREs\f: OUN KE[LO]-
+[35:22] GOS DE sO?OP Efh[HN]
+[35:23] AhOUN ATOUSI?[A
+[35:24] hE \NTEEIM?[I]N?E? [
+[35:25] jE APE[
+[35:26] AUW fOU[
+[35:27] TDIAFO?R?[A
+[35:28] M\N P?[
+[36:1] \MPTHR\f M\N? O?U?[
+[36:2] \NNOUSIA \NATP[WsE
+[36:3] AUW TDUNAMIS E[
+[36:4] EU\NTES \MMEU \N?[OU]-
+[36:5] KOINWNIA A?[P]O?U?N?[Af]
+[36:6] [h]\N OUP?R?Aj M?\N O[U
+[36:7] [ &+-9$   ]I?O EIT?[E
+[36:8] [ &+-10$   ]W?M.[
+[36:9] &(2 lines missing)$
+[36:12] [ &+-11$    ]E?: .[
+[36:13] [ &+-10$   ]\N?TOU[
+[36:14] [ &+-10$   ]E OU[
+[36:15] [ &+-10$   ]MA[
+[36:16] [ &+-10$   ]N gAM?
+[36:17] [ &+-7$ Ef]sOO[P]
+[36:18] [h\M] MA? NIM [.....]W?M[
+[36:19] [..] \MMAU [\NOU]A?EIs NI?M?
+[36:20] [Ef]sOOP M\N \NSWMA-
+[36:21] [TI]K?ON M\N NATSWMA
+[36:22] [P]E?EI PE PsEjE \N\NhU-
+[36:23] [POS]T?ASIS ATRE OUEEI
+[36:24] [....] \NTEEIhE: EIsjE
+[36:25] [.....]E?A?.EN M\N NOU
+[36:26] [ &`9+-$   ]E Ef\RBOH?-
+[36:27] [QI \NNET\RT]A?RASSE N\M
+[36:28] [ &`7+-$ ]OUANh ABA[L]
+[36:29] [ &`8+-$  ER]EsAOU
+[37:1] [E]EI SOUWWN\f fNA-
+[37:2] [M]OUTE ARAf: OUN h\N-
+[37:3] [s]EjE DE sOOP hAEINE
+[37:4] [ME]N? EUOEI \NSN?[EU: h\N]-
+[37:5] [K]AUE [D]E EUsOO?[P hARI]
+[37:6] [h]ARAU [.....]ME[
+[37:7] A?TOU[
+[37:8] [..].[
+[37:9] &(2 lines missing)$
+[37:11] [.]T?O[
+[37:12] [.]EIPAR[
+[37:13] [A]U?W EU[
+[37:14] j?WS [
+[37:15] H? NET?[
+[37:16] HU [.].[ &`8+-$  ]AB[
+[37:17] H KATA N[ET]E OU?[N]TOU?
+[37:18] XRONOS [\MM]EU AUW [NE]-
+[37:19] EI: H OUOU?ETOU AR?[AU]
+[37:20] H EUhAT\R ANOUERH[U]
+[37:21] H NEU OUA[E]ETOU H [NA]
+[37:22] TSMH S\NTE?: H NA? T?[SMH]
+[37:23] \NhAPLOUN: H N?[
+[37:24] NIM: H \N.[
+[37:25] TOU: H N.[ &`7+-$ sO]-
+[37:26] OP KATA Q?[E......sO]-
+[37:27] OP DE ABA[L
+[37:28] NET\R[SUMFWNI
+[38:1] EUsOOP hARIhARAU:
+[38:2] sAN?TOUPARjOU [AU]W
+[38:3] \N?SEhATROU: h\NhA?E?[I]
+[38:4] [NE DE] OUN gAM \MM[EU]
+[38:5] [...] KATA \NS[TO]IXIO[N]
+[38:6] [\NNE]T\R?[SUMF]WNI: E[
+[38:7] [ &`9+-$   O]UDIA
+[38:8] [ &`11+-$    ].[
+[38:9] &(2 lines missing)$
+[38:11] [ &`11+-$    ]. DE? [
+[38:12] [ &`10+-$    ]sWPE [
+[38:13] [ &`10+-$   ]N?OUS?[
+[38:14] [ &`11+-$    ]P DE? [
+[38:15] [.]U?A?[....hARI]h?ARA[U]
+[38:16] [.]SA.[..]N?[..A]U?W? \NsA-
+[38:17] [M]\NT [K]ATA? [N]ETE OUN-
+[38:18] [TO]U SMH: A?[U]W? SAP SNEU
+[38:19] [KA]T?A NET\R[S]UMFWNI
+[38:20] [AU]W OUSAP \NOUWT KA-
+[38:21] [TA] PMA TH?R\f: AUW h\N
+[38:22] [OUM]\N?TATSAUNE KATA
+[38:23] [NET]s?OOP h\M PsIBE?
+[38:24] [ &`7+-$ \N]TAhsWP[E]
+[38:25] [ &`8+-$  ]O?U: M\N PM?[A]
+[38:26] [THR\f...] \M?P[12hAE]12: AU-
+[38:27] [W......] \N?TAU THRO?[U]
+[38:28] [ &`7+-$ EUs]O?O?P MEN?
+[39:1] EUhHP: ALLA AhOUjOOU
+[39:2] h\N OUWNh ABAL: OUTE
+[39:3] \MPOUgW OUs \NOUANhOU
+[39:4] ABAL: OUDE \MPOUgW OUs
+[39:5] \N\RONOMAZE \N\NAGGE-
+[39:6] [L]O?S: NETE OUNTOU SMH
+[39:7] [D]E \MME?[U SEhA]T?\R ANET\R-
+[39:8] [SU]MF[WNI EIT]E \MPSAN-
+[39:9] B?A?[L EITE \MPSA]NhOUN:
+[39:10] hI?T?[ &`9+-$   Ah]O?U?-
+[39:11] jOO[S
+[39:12] TSE[BAK
+[39:13] PALIN s?[A AN]H?hE A?[UjI H]-
+[39:14] PE \NfTAU [\N]SAP: AU[MI]-
+[39:15] SE \MMAU [\Ns]AM\NT \N-
+[39:16] SAP AUW [A]UsWPE?
+[39:17] \MM\N?T?[......]AN?[
+[39:18] ETBE NE[EI] MEN [A]h?\Nj-
+[39:19] PE RWsE \ssE GAR A-
+[39:20] TREPOUEEI POUEEI j?PE-
+[39:21] gAM NEf \NTAf At KAR-
+[39:22] POS: AUW [\N]T?\NT\MsWPE
+[39:23] sA ABAL [E]N?NOUjE \N-
+[39:24] SAAh[E] \N?[SA] \M?MUSTH[RI]-
+[39:25] [O]N? [.....] P?E PNE[
+[39:26] [ &`7+-$ G]AR ETO[EI
+[39:27] [....\N\MY]U?XH: N?[
+[39:28] [......\N]Z?WD[ION
+[39:29] &(2 lines missing)$
+[40:1] \NNOUhUPOSTASIS \N-
+[40:2] B\R\RE: PBEKE DE ETOU-
+[40:3] NAKAAf AhRHI+ \MPEEI
+[40:4] \NTEEIMINE PE POUjE-
+[40:5] EI: H PENANTION EfN?[A]-
+[40:6] sWPE \M?ME?U \MPE?-
+[40:7] T\R NAB?[I: PET\R] N?ABI O[UA]-
+[40:8] EET\f E[....] N?AsW?[PE]
+[40:9] [h\N] O?[U &`7+-$ h\N] OU
+[40:10] [ &`12+-$     ] \M?PKE?
+[40:11] [ &`12+-$     ] \NN[
+[40:12] [....]sE?[... jE]K?ASE
+[40:13] [hA]TEhH \M?P?AT[12K]12\RDO-
+[40:14] K?IMAZE [\MP]ETE [2ERE]2OUE-
+[40:15] EI NATEO?[UO] \NKEOU
+[40:16] [E]EI? [ETBE OUDU]N?AMIS ES-
+[40:17] j?AS[I] M\N OU[G]NW?SIS:
+[40:18] \NQEION M\N OUjIM E-
+[40:19] MAUsMIsE AhHT\f:
+[40:20] ALLA EKA\RDOKIMAZE
+[40:21] jE Es PE O?[U]A?CIOS ATREf-
+[40:22] O?UANhOU [A]BAL: EKSAU-
+[40:23] [N]E jE SE?.[.].\N?[.] API-
+[40:24] [T\N] sA Pj?[....N]E?T\R?
+[40:25] [N]ABI: EU[
+[40:26] [\MPI]WT T[
+[40:27] [...]POU[
+[40:28] &(2 lines missing)$
+[41:1] PETEssE: \MP\ROUWsE
+[41:2] At gAM \MPAISQHTOS KOS-
+[41:3] MOS ETET\NgWsT \NSWEI-
+[41:4] EN PEEI \NT?AhjI \MPOUjE-
+[41:5] [E]I ABAL h\M PNOHTOS KOS-
+[41:6] [MO]S: NEEIsE[2jE]2 DE ARHh ARW-
+[41:7] [T\N \M]P\R[....]OU \NOUAI?
+[41:8] [ &`9+-$   ]OUTE EPOU
+[41:9] &(2 lines missing)$
+[41:11] [ &`10+-$   ]NNE?[
+[41:12] [f]\R?NO?[EI.....] \NffI[
+[41:13] [.]E?U: j?[.... P]K?ESE[EPE]
+[41:14] tN[AsEjE A]RAU Pj?[WK]
+[41:15] A?BAL? [.....]jE: sINA
+[41:16] [\N]f?AIE[U:....]E E?T?\RNAB[I]
+[41:17] [ &`9+-$   ]KA?[..] \M?[P]OU
+[41:18] [\R]N?OEI \MM[A]U \NgI \MYU-
+[41:19] [X]H ETh\N SWMA: NEThIj\N
+[41:20] P?KAh M\N NET\MPB\L \M-
+[41:21] PSWMA: NE?[Th]\N TPE: NA-
+[41:22] sWOU A\N[AGG]ELOS: PMA-
+[41:23] \NTAh\N[sEjE] A?R?Af h?\N
+[41:24] s?E?j?E? [NIM:] NE?EI j?[
+[41:25] [ &`9+-$   ] \N?SIOU [
+[41:26] TOU[
+[41:27] j?OUM?[E
+[41:28] EITE HD?[H
+[41:29] AhOUN AF?[
+[41:30] NEEIET?[\f
+[42:1] H Ef?gWsT AhOUN APE-
+[42:2] SNEU H EfgWsT AhOUN
+[42:3] APSAs\f \MPLANHTHS
+[42:4] H AhOUN APM\NTSNAUS
+[42:5] \NZWDION: H AhOUN A-
+[42:6] PMAAB[ES]E? \NhWR?O-
+[42:7] SK?OPO?[S....].[
+[42:8] &(2 lines missing)$
+[42:10] [..]S?E \N[
+[42:11] [.]sE hO?[......]ET?[
+[42:12] [.]M\NT[ &`7+-$ ]P?OR.
+[42:13] [.]N? N?E N[EEI P]Hh A?-
+[42:14] hRHI+ As?[......] \M-
+[42:15] MO..[\N]A[......]AN
+[42:16] TO.[..] \MP?[.....] M\N?
+[42:17] [N]I?AY? EIT[E NETh\N TPE]
+[42:18] EITE NEThIj\M? PKAh?
+[42:19] M\N NEThAPESHT \MP[KAh]
+[42:20] KATA \NKOINWNIA M\N
+[42:21] \MMERISMO?[S] NABAL h\N
+[42:22] NEEI AUW [h]\N PKESE-
+[42:23] EP[E] P[.....] \MMEROS
+[42:24] [KA]T?A GENO?[S AU]W? KATA
+[42:25] [EI]N?E ..[
+[42:26] [ &`13+-$      ].[.].
+[42:27] [ &`10+-$   S]E?NAhU
+[42:28] [POTASSE: E]UNTES gA[M]
+[42:29] [\MMEU.....] \MPSAhRE
+[42:30] [.....SEsOO]P hARIhAR[AU]
+[43:3] &(3 lines missing)$
+[43:4] [.]EU[.].[
+[43:5] \M?POUAEI?[
+[43:6] [.] NIM [
+[43:7] &(+-12 lines missing)$
+[43:19] [....].[ &`9+-$   ]O[
+[43:20] [S]WMA \MM[......]T?P.[
+[43:21] [O]U KW[.....B]ARB[H]-
+[43:22] [LW] \NNOU[TE.....]EP[
+[43:23] [..]ETE[
+[43:24] &(+-3 lines missing)$
+[43:25] [.]HTOS A[
+[43:26] .ITHsOT[
+[43:27] &(1 line missing)$
+[44:3] &(3 lines missing)$
+[44:4] [ &`8+-$  O]UA[N]h?OU [A]-
+[44:5] [BAL......] \NTEEIM[I]-
+[44:6] [NE &`8+-$  ] \NTEEI[
+[44:7] &(+-11 lines missing)$
+[44:18] W?[
+[44:19] W?[ &`9+-$   ]K?M[.].[
+[44:20] [A]GGE[LOS \NNO]H?TOS: ES\R[
+[44:21] TE \N?[......N]OHTOS? [
+[44:22] [.]P[ &`8+-$  ]PSA[hRE
+[44:23] [ &`8+-$  TO]UjO A?[
+[44:24] &(+-3 lines missing)$
+[44:25] [ &+-8$  ] \M?MAU SO?[
+[44:26] [ &+-8$  ].[.]EREPA?[
+[44:27] &(1 line missing)$
+[45:1] [.....].[
+[45:2] [..] \M?MAN[
+[45:3] [...]KOSMOS? [
+[45:4] [O]S AUW [
+[45:5] [.]IKOS [
+[45:6] [K]OSM[OS
+[45:7] &(+-13 lines missing)$
+[45:20] [.]EP \N.[
+[45:21] AhOUEI [
+[45:22] [.]AZE DE? [
+[45:23] M?\N NE[
+[45:24] NETOU[
+[45:25] \N?[
+[45:26] &(+-4 lines missing)$
+[46:1] [......].OUA?[
+[46:2] [.....].OOUNE[
+[46:3] [.....].E?E?I: PAA?[
+[46:4] [ &`9+-$   ]HUE \M?.[
+[46:5] [ &`10+-$   ] EfO[EI \N
+[46:6] [ &`9+-$   \N]QE \N[
+[46:7] &(+-13 lines missing)$
+[46:20] [ &`9+-$   ]PhR?A?U [\N]
+[46:21] [ &`9+-$   ]REN: M[\N]
+[46:22] [ &`9+-$   ]A?EITOU[
+[46:23] [......sA AN]HhE M?[
+[46:24] [ &`9+-$   R]EN MEN?
+[46:25] [ &`13+-$      ]KOS
+[46:26] &(+-4 lines missing)$
+[55:15] &(+-15 lines missing)$
+[55:16] .[
+[55:17] ETAh?I?[KA]RW?[EI PAjEI jE]
+[55:18] MATAMA[EI
+[55:19] E?s? TE TgA[M
+[55:20] N?A?jWK\M [
+[55:21] [GE]NEA TH?[R\S
+[55:22] [..].M?\N?.[
+[55:23] &(+-7 lines missing)$
+[56:15] &(+-15 lines missing)$
+[56:16] [ &`16+-$          ]M
+[56:17] [ &`8+-$  ]\M?MATE PNA.
+[56:18] [ &`8+-$  ].f: E[M]PsA
+[56:19] [ &`8+-$  ]HR PE: AU[W]
+[56:20] [ &`7+-$ ] THR\f \M?P?[
+[56:21] [ &`7+-$ ].A h\N T?[
+[56:22] &(+-8 lines missing)$
+[57:16] &(+-16 lines missing)$
+[57:17] hH[
+[57:18] GN[WSIS
+[57:19] RO[.]A?R[
+[57:20] MOUN AB[AL
+[57:21] \M?P?NAg \N[
+[57:22] jE AhIs?W[PE
+[57:23] [..]M?A?[
+[57:24] &(+-6 lines missing)$
+[58:16] &(+-16 lines missing)$
+[58:17] [ &`16+-$         ]M
+[58:18] [ &`15+-$        ]. \M
+[58:19] [ &`11+-$    ].h?.[.] \N?NA
+[58:20] [ &`10+-$   ]KEES \NTA?[
+[58:21] [ &`8+-$  ]. DE h\N \NK?O[S]-
+[58:22] [MIKOS.....]N?[.] ABA?L [
+[58:23] [ &`14+-$      ]P?[
+[58:24] &(+-6 lines missing)$
+[61:1] [E]T?hAN?[....N]ET\NsEERE EU
+[61:2] [..]M[&`1+-$]T?E \PPO[
+[61:3] [.]I?W?[ &`8+-$  ]j?[E K]A?TA QE .
+[61:4] [ &`10+-$   T]M\NT\RRO \M[
+[61:5] [ &`11+-$    ] PEEI DE Ah[
+[61:6] [ &`14+-$       ].T\f T[
+[61:7] &(+-4 lines missing)$
+[61:11] [ &`11+-$    ]NAPO[
+[61:12] [ &`11+-$    ] NIM EU[
+[61:13] [ &`12+-$     ]UE[
+[61:14] &(+-16 lines missing)$
+[62:1] [..]jE h\M P[E]T?..[.....]A?UN[
+[62:2] [.]T? EN: A?[UW &`9+-$   ]HE[
+[62:3] [..] GAR PE ET?K.[ &`7+-$ ]\M[P]-
+[62:4] [ET]\NSAUNE \MP?[
+[62:5] [..].EU jE PA.[
+[62:6] &(+-4 lines missing)$
+[62:7] [KATA] M?E?R?[OS
+[62:8] [...]TE sA?[
+[62:9] [....]IS.[
+[62:10] [.....].[
+[62:11] &(+-16 lines missing)$
+[63:1] [ &`13+-$      ]. DE h\N
+[63:2] [ &`10+-$   PKES]EEPE
+[63:3] [A]hRH?[I+...]E [P]K?Ah: A?[U]W A[h]-
+[63:4] [O]U?sEj[E] \N?QE \N?NIAG?G?ELO[S]
+[63:5] [......].EfOEI \NQE \N?NI-
+[63:6] [QHRION \NA]G?RIOS: AU[W] P?AjEf
+[63:7] [ &`8+-$  ]N?[......]A?hE A
+[63:8] [ &`14+-$       s]A ANH-
+[63:9] [hE &`14+-$       ]QH
+[63:10] [ &`15+-$        ]H?RI
+[63:11] [ &`15+-$        ]E[
+[63:12] &(+-5 lines missing)$
+[63:18] [AB]A?L? h\N? A.[
+[63:19] [..]TE \NTAY .[
+[63:20] [...]. AhINE?U? [A
+[63:21] E?f..EAR.[
+[63:22] AUW PEf[....]NE OUhR[AU
+[63:23] [...] AUW? [...] P?Ef..[
+[63:24] &(+-7 lines missing)$
+[64:1] ANAK [ &`10+-$   ET]-
+[64:2] BE j?[E] AhI[NE]U A?[NOUA]EIN?
+[64:3] THR?OU E[2U]2KWTE? [\MM]AEI EU?[jE]-
+[64:4] RO [h\N] OUKWh\T: A[UW
+[64:5] EI h[\M] PO?UMHTE [
+[64:6] \M.[.....].[
+[64:7] A.[
+[64:8] A[
+[64:9] TM?[
+[64:10] &(+-6 lines missing)$
+[64:16] [ &`7+-$ \NAG]G?ELOS E[T
+[64:17] [ &`7+-$ h]A?TOUWEI: A?[UW]
+[64:18] [ &`10+-$   ]P?OUE[EI
+[64:19] [...]...H..[..] \NGAMALI-
+[64:20] [HL: P]H? EThIj[\N \MP<]N?A> ET[.].
+[64:21] [......]A?.[....]OS K?[
+[64:22] &(+-8 lines missing)$
+[65:1] [ &`9+-$   ] D?E \NAGGELOS
+[65:2] [ &`8+-$  E]T?\R?P?ARALAM-
+[65:3] [BANE \MMAU TH]ROU [
+[65:4] [ &`7+-$ ].: M?\N NE?[TO]UP.
+[65:5] [.....AU]W A?fj[I \M]MAEI
+[65:6] [ &`7+-$ ]H?T Af[jW]K? \M
+[65:7] [ &`14+-$       ]PA
+[65:8] [ &`15+-$        ]g?W
+[65:9] [ &`15+-$        ]U
+[65:10] &( 1 line missing)$
+[65:11] [ &`15+-$        ]Ef
+[65:12] [ &`9+-$   NE]S?MELOS
+[65:13] [ &`12+-$     ]OUKO
+[65:14] [ &`12+-$     ]PAhO-
+[65:15] [RATOS &`9+-$   ]EI
+[65:16] [ &`15+-$         ]S:
+[65:17] [ &`8+-$  ]K?R[I]S[IS E]I?
+[65:18] [ &`8+-$  ]K?HS[..]A? NHj
+[65:19] [ &`9+-$   ] NIM [ETK]H
+[65:20] [ &`10+-$   ]T?H?[..] \M
+[65:21] [ &`9+-$    P]HG[H] \NAT-
+[65:22] [MOU &`7+-$ ]E?fAN?\h:
+[65:23] [ &`13+-$      ]P?SNEU
+[65:24] [ &`11+-$    KAR]Wf
+[65:25] [ &`11+-$    NO]U?TE
+[65:26] &(+-4 lines missing)$
+[66:1] jAKMS? AB?[AL h\N
+[66:2] .E? \M?PN[OUTE
+[66:3] P?[EN]T?AU[S]F[RAGIZE \MMAf]
+[66:4] Ah[OU]T?SAEI[Af h\N TSFRA]-
+[66:5] GI[S \N]TP?E: [
+[66:6] \N[
+[66:7] E
+[66:8] .[
+[66:9] A
+[66:10] S[.].[
+[66:11] APEf?[
+[66:12] NAg [\N
+[66:13] TOU[
+[66:14] \N[
+[66:15] Z[
+[66:16] THR?[..]..N?[
+[66:17] AU[W A]hINE?[U
+[66:18] T[...]EU: [ &`9+-$   A]-
+[66:19] TM[O]U?j?[g
+[66:20] NE[T]E P[
+[66:21] EN sA[
+[66:22] gW?[
+[66:23] \NT[
+[66:24] Aj?[
+[66:25] &(+-4 lines missing)$
+[67:1] [ &`8+-$  ] EUNAsWPE
+[67:2] [ &`11+-$    ] \MPNOU-
+[67:3] [TE &`8+-$  ]OUShIME
+[67:4] [ &`9+-$   ] ESh\N? [O]USTO-
+[67:5] [NOS......\NT]ERES?[j]PO
+[67:6] [ &`10+-$   ]j\N[.]E?U
+[67:7] [ &`14+-$       ]ON
+[67:8] [ &`14+-$       ]EM
+[67:9] [ &`15+-$        ]H
+[67:10] [ &`14+-$       ]E M\N
+[67:11] [ &`14+-$       ]PE
+[67:12] [ &`11+-$    T]H?R?O?U?
+[67:13] [ &`11+-$    ]. \NhWB
+[67:14] [....] h\NR?W?M?[E ...]S: AUW
+[67:15] [.....] h\NhIA[ME M\N h]\N?RW-
+[67:16] [ME \NTEE]I?MIN[E.....\M]-
+[67:17] [PEL]A?AUE [2\N]2NE[ThIj\M P]KAh
+[67:18] [SOU]W?NOU: j?[E....]EI
+[67:19] [.....]E NIM [......]NOU
+[67:20] [\NS]E?NE?I? hA NEEI M[\N \MM]ES
+[67:21] [h]\N?HEI jE NEEI NA[t E]SOU
+[67:22] [....]NOUTE [......]NE
+[67:23] [....].[..]OTO?[......] ABAL
+[67:24] [ &`7+-$ ]A?I?WN [.....]O?N:
+[67:25] [ &`16+-$         ]L?
+[67:26] &(+-4 lines missing)$
+[68:1] M\N NET?A[
+[68:2] \NTAUP?[
+[68:3] PN[O]UTE [
+[68:4] jI?[N] \Ns[AR\P
+[68:5] h\M? [P]AKA?[
+[68:6] h\R[TE
+[68:7] E[
+[68:8] RE?[N
+[68:9] TOU[
+[68:10] T?[
+[68:11] \NDIA[ &`12+-$     MU]
+[68:12] STHR[ION
+[68:13] \NT.[.....].h\M? [
+[68:14] [......N]OUTE A[
+[68:15] ..[.....]f?jO.[
+[68:16] TE.[...O]UANh? A?[BAL?
+[68:17] T[......]NETASAU[NE \MMAf]
+[68:18] #26[M]A?R?S?ANHS#26

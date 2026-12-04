@@ -1,0 +1,57 @@
+# ( codex IX ) The Thought of Norea
+# NHC IX, ord 41  —  诺雷亚的思想
+# 底本：Marcion (Milan Konvicka), NagHammadi.msql, GPL v2
+# 标记：[page:line] 为抄本页码/行；'/' 为行末；'-' 为跨行连写；'?' 为存疑字母；'[...]' 为校补；'<...>' 为缩写。
+
+[27:11] PIWT/ \MPTHR\f. TEN[NOIA]
+[27:12] \MPOUOEIN. PNOUS? [ETOU]-
+[27:13] Hh h\N NET/jOSE Eh?[RAI+]
+[27:14] Ej\N NET\M?PSA \MP[IT\N]
+[27:15] P?OUOEIN ET/OUHh [h\N]
+[27:16] [N]ET/jOSE: TSMH \N[TE]
+[27:17] [T]ME P?NOUS? ET/SOU[TWN]
+[27:18] [P]LO?GO?S? \NAT/g\MgWM[\f]
+[27:19] [A]UW TS?MH \NNAT/s?A?[jE]
+[27:20] [E]R?OS PIW?T/ \NAT/T?[AhOf]
+[27:21] NWREA T?A?I?+ ETAs[KAK E]-
+[27:22] hRAI+ EROOU AUSW[T\M]
+[27:23] AUjIT\S EhOUN EP?ES?TO-
+[27:24] POS \NOUOEIs NIM) AUTA-
+[27:25] Af NAS \MPIWT/ \MPNOUS
+[27:26] \N?<ADAM?A> M\N TKESMH? \N?-
+[27:27] T?E [3\NTE]3 N?ET/OUAAB
+[28:1] jEKAAS ESNA\MTON \M[MOS]
+[28:2] h\N TEPINNOIA \NNAT/sAj[E]
+[28:3] ERO[2S]2: jEKAAS E[2S]2NA\RKL?[H]-
+[28:4] RONOMI \MPsOR\P/ \NNOUS
+[28:5] ETA[2S]2jIT\f: AUW \N[2S]2\MTO?[N]
+[28:6] \MMO[2S]2 h\M PAUTOGENHS
+[28:7] \NNOUTE: AUW \NSjPOS
+[28:8] OUAAS \NQE hWWf ON \NTA?[S\R]
+[28:9] KLHRONOMI \MPLOGOS ET?[O]-
+[28:10] N\h? A?UW \NShWT\P/ AN[AT/]
+[28:11] TA?K?O THROU: AUW \N?[SsA]-
+[28:12] [jE] h\M PNO[2U]2S \MPIWT/: AUW?
+[28:13] [ASI] ESsAjE h\N \NsAjE \M-
+[28:14] [PWN]\h: AUW A[2S]2gW \MPEM-
+[28:15] [TO EB]OL \MPET/jOSE ESA[MA]-
+[28:16] [hTE \MP]ENTAS?j?I?T\f hAQH [\MFO]-
+[28:17] [OU \NT]APKOSMOS sWPE
+[28:18] [OU]\N?TAS \MMAU \MPNO[g \N]-
+[28:19] [NO]US \NTE [P]AhORA[T]OS A[UW]
+[28:20] [St E]OOU \MP[2ES]2E?[I]WT/ A[UW]
+[28:21] [ES]sOOP/ \NhRAI+ h?\N NET.[
+[28:22] [...]. \NhRAI+ h[\M] P/PLHRWMA
+[28:23] [AUW \N]SNAU AP/?PLHRWMA:
+[28:24] [OU\N h]ENhOOU NAsWPE \NS-
+[28:25] [NAU A]P/PLHRWMA: AUW
+[28:26] \NSAsWPE AN h\M PsTA:
+[28:27] OU\NTAS DE \MMAU \MP\fTAU
+[28:28] \NBOHQOS ETOUAAB) EU\RPRE
+[28:29] SB?EUE hAROS hAT\M PIWT/ \M-
+[28:30] P?[T]HR\f: <ADAMA> PAI+ PE
+[29:1] ET\MPSANhOUN \N\NADAMAS
+[29:2] THROU: EU\NTA[2U]2 \MMAU \N-
+[29:3] TNOHSIS \NNOREA: ESsAjE
+[29:4] ETBE PRAN SNAU EU\R hWB
+[29:5] AOURAN \NOUWT/:#27#27#27#27#27#27#27

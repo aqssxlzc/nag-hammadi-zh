@@ -1,0 +1,114 @@
+# ( codex XII ) The Gospel of Truth
+# NHC XII, ord 56  —  真理福音（XII）
+# 底本：Marcion (Milan Konvicka), NagHammadi.msql, GPL v2
+# 标记：[page:line] 为抄本页码/行；'/' 为行末；'-' 为跨行连写；'?' 为存疑字母；'[...]' 为校补；'<...>' 为缩写。
+
+[53:19] [.....]..[
+[53:20] [AUW] NETSWT\M ERO?[f
+[53:21] [NEf]t NAU \NttPE [M\N PISTOI \N]
+[53:22] [OUS]MOT \NTAf Ps?[HRE \MMERIT]
+[53:23] [AfO]UWN\h NAU EBOL? [AfTAMOOU]
+[53:24] [EPEI]WT/ PIATsAj? [\MMOf E]
+[53:25] [AfNIf]E \MPEfMEEUE E?[hRAI+ ERO]
+[53:26] [OU AfEIR]E \MPEfOUW?[s: AhAh gE]
+[53:27] [jI \MPOU]OEIN NEfh\N PS[MOT \NSA]
+[53:28] [R\C NE]UhO \Ns\MMO PE [EROOU]
+[53:29] [&`4-5$]  ENEfKTAEIT \M.[
+[54:18] &(lines 1-18 lacking)$
+[54:19] [M\RRE ETgL]\M?LOMT AfPOR?[KOU]
+[54:20] [ &`9+-$   ] \NB\RRE AfSOO?[hE E]
+[54:21] [hRAI+ DE \NNAE]I? \NTAUSLAATE O?[UMO]
+[54:22] [EIT AfsWP]E \NNAEI ETSO<R[M>: OU]
+[54:23] [SOOUN Afs]WPE \NNAEI ET?[O \NAT]
+[54:24] [SOOUN: O]UM\NTATMOU ASs?[WPE]
+[54:25] [\NNAEI ETM]OOUT PAEI P[E PsWS]
+[54:26] [EfKW EhR]A?I?+ \MPI\YTAEIO?[U M\N YIS]
+[54:27] [\NESOOU] N?AEI ETE \MPOUSW[R\M Af]
+[54:28] [sINE \NS]A PAI+ \NTAfSWR\M? [
+[57:1] [fOUON\h EBOL] h\M MA N[IM EfsAN]
+[57:2] [TWh EthUL]H? T?HR\S P?[IStNOUfE]
+[57:3] [\NTAf ft] \MMOf EPO?[UOEIN AU]
+[57:4] [W h\N TEfM\N]ThARshHT#261 [fjOSE]
+[57:5] [Ej\N SMOT N]IM: PMAAj[E GAR AN]
+[57:6] [PE EsAfsW]L\M ALLA P[<PNA> PET]
+[57:7] [sWL\M ERO]f? \MPRHTE ET?[EP<PNA>]
+[57:8] [SWK EBOL \M]PIStNOUfE [EROf AU]
+[57:9] [W P<PNA> PE]Tt \MTON NA?[f
+[57:10] [....\M]M?Of EjWf.[......]
+[57:11] [....EBOL]h\N NIStNO[UfE \Ns]
+[57:12] [<RP> ETA<Rs> O]UEBOL h\N NI[StNOUfE]
+[57:13] [GAR PE: OU]YUXIKON \M[PLASMA]
+[57:14] [ &`10+-$   ]. EREPME[RISMOS]
+[57:15] [ &`11+-$    ]M? PMA .[
+[57:16] [ &`12+-$     E]TBE [PAI+ AfEI \N]
+[57:17] [gI PNAhTE AfBWL] EBOL \M?[PIME]
+[57:18] [PISMOS AUW AfE]I EPjW[K EBOL]
+[57:19] [EThHM jE]K[AAS \N]NEfsW[PE]
+[57:20] [EfSWT] EEI N?[Af \N]gI PIAROs [AU]
+[57:21] [W fN]A?BWL h[\M P]TWT \N?[hHT ET]
+[57:22] [jHK]PAI+ P[E P]sAj?[E \MP<sM>]
+[57:23] [NOU]f?E ENT[AU]T?As?[E OEIs \M]
+[57:24] [MOf PO]UjAE?[I P]E \NNAE[I ETOU]
+[57:25] [MOUTE] EROO[U EU]SO<MT> E?[BOL hH]
+[57:26] [<Tf> \MPO]U?jA[EI E]TEOU?.[
+[57:27] [...OUO]Nh [PA]EI ETj[
+[57:28] [.....] EUSO<MT> EBO[L
+[57:29]                   jW[
+[58:1] [PE POU]OEIN PAI+ [ETE <MN> hAIBES]
+[58:2] [\NhHT]\f? <jN> \MM[ON EsjE sAf]
+[58:3] [EI \N]g?I PIPLHRW?[MA: AUW \MPE]
+[58:4] [PI]sTA sWPE [EBOL hITOO<TS>]
+[58:5] [\Nt]PLANH: AUW A[SsWPE ETBH]
+[58:6] [H<TS> N%87]tM\NTNO?[UTE \MPEIWT \N]
+[58:7] [AT]sITS Aft \NO[UOEIs \MPIsTA]
+[58:8] [KAI]TOI NEfsOOP? [\NgI <MN> LAAU]
+[58:9] [ET]N?AsTAUO \MP[RHTE \NEI \MPI]
+[58:10] [ATjW]<hM> ALLA OU[
+[58:11] [PBA]QOS \MPEIW[T
+[58:12] [MEEU]E hOLWS hAT[OOT
+[58:13] [...]fsWPE: E[
+[58:14] [...]MET ETE P?[
+[58:15] [...] \NTE PT.[
+[58:16] [....] PgI?[NE
+[58:17] [.]O?UN PE?[TSTO EBOL GAR SE]
+[58:18] [MO]UTE ERO[f jE OUMETANOIA]
+[58:19] E?TBE PAI+ A?[AFQ]A?R?[SIA PWT \NSA]
+[58:20] PNOBE hI?[NA] j?EK[AAS EfEsW]
+[58:21] [PE] \NgI OU[TAL]gO: P.[
+[58:22] [....]. \N.[.]sWPE [...PAI+]
+[58:23] [PKW] EBOL? [PE] hITOO?[<Tf> \MPLO]
+[58:24] [G]O?S \N?TE [PI]PLH[RWMA: PAI+]
+[58:25] [GA]R EsAf[P]WT EP[EI+MA ETE]
+[58:26] [P]sWNE \M?[M]AU E[BOL jE ft \N]
+[58:27] [T]OO<Tf> M[..]L?I?.[
+[58:28] [PI]sTA: EBOL jE P[ET\R sTA]
+[58:29] [f]t \NTOO<Tf> TAI?+ T[E QE \MPIPLH]
+[58:30]                               [RWMA]
+[59:17] &(lines 1-17 lacking)$
+[59:18] [PAI+ h\N TOUMHTE] A?U?sA?[jE E]
+[59:19] [P<XS> jEKAAS] S?E?[N]A?jI \NO[USTO]
+[59:20] [\NgI NA]I+ ETs?<TR>TWR AUW \N?[TO]
+[59:21] [O<Tf> \NS]EjI \MPITW<hS>: P[ITW]
+[59:22] [<hS> GAR]P?EPNAE \NTE PEI?W?[T]
+[59:23] [EAf]NAE gE NAU AUjI \MP[ITW]
+[59:24] [<hS> PA]EI PE AUj?[WK] E?B?[OL: NIS]
+[59:25] [KEUO]S GAR ETMs[AYTAh]
+[59:26] [SOU hO]T?AN GAR Ef?[s]AN[BWL E]
+[59:27] [BOL \NgI] PITWh?\S? Afs?[
+[59:28] [sOU]E?IT: TLOEIgE [ETREf\R]
+[59:29] [\NOUX]R?IA PBWL E[BOL \MPI]
+[59:30] [TW<hS>] TE sAfKA[TEXE
+[60:17] [.]s[
+[60:18] [.]N? EPEI?D?[H EU<hM> PBAQOS \M]
+[60:19] [P]EfMEEUE P?L?O?GO?[S DE \NTAf]
+[60:20] [E]I AfOUONhOU EBOL? [PNOUS \N]
+[60:21] T?E PLOGOS ETsA[jE AN jIN]
+[60:22] [\MP]EhOOU ETENEfg?E[ET EUMOU]
+[60:23] [TE EROf] jE? M?[E]EUE EPE[IDH Ef]
+[60:24] [gW \N]hH[T\f] EMPA<Tf>[OUWNh]
+[60:25] [EBO]L fNA?sWPE D[E ETREfOU]
+[60:26] [W]\N?h EB?OL hOTAN? [EfsANEU]
+[60:27] [DOKEI] \NgI POUWs [\MPE<Tf>]
+[60:28] [OUWs]E PIOUWs? [PE<Tf>MO]
+[60:29] [<TN> \M]P?EfhHT TH[<Rf> \NhH<Tf>
+[60:30] [\NgI PE]IWT AUW P[E<Tf>EUDOKEI]
