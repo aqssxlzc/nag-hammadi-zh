@@ -115,12 +115,23 @@ hr { border: 0; border-top: 1px solid var(--rule); margin: 2.4rem 0; }
 /* 篇目页 */
 .piece .codex { font-size: .8rem; letter-spacing: .12em; color: var(--ink-3);
                 margin-bottom: .5rem; }
-.piece h1 { margin-bottom: 1.6rem; }
+.piece h1 { margin-bottom: 1.4rem; }
 .piece h2 { margin-top: 2.4rem; }
+
+/* 题解 / 译文 / 注释：小标签 + 题解底线，三段界线分明 */
+.piece .summary { margin: 0 0 2.6rem; padding: 0 0 1.7rem;
+                  border-bottom: 1px solid var(--rule-2);
+                  color: var(--ink-2); font-size: .95rem; }
+.piece .summary p { margin-bottom: .85rem; }
+.piece .summary p:last-child { margin-bottom: 0; }
 .piece .verse p { text-indent: 1.6em; }
 .piece .verse p:last-child { margin-bottom: 1.6rem; }
-.piece .notes p { font-size: .9rem; color: var(--ink-2); }
-.piece .notes p { text-indent: 0; }
+.piece .notes { margin-top: 1.2rem; }
+.piece .notes p { font-size: .9rem; color: var(--ink-2); text-indent: 0; }
+.piece .notes .footnote > hr { display: none; }
+/* 放在正文规则之后，压过 .verse p / .notes p 的缩进与字号 */
+.piece p.block-label { margin: 0 0 .7rem; font-size: .78rem; letter-spacing: .18em;
+                       color: var(--ink-3); font-weight: 400; text-indent: 0; }
 nav.pager { margin: 3rem 0 1rem; padding-top: 1.2rem; border-top: 1px solid var(--rule);
             display: flex; justify-content: space-between; font-size: .88rem; }
 nav.pager a { color: var(--ink-3); }
@@ -219,6 +230,9 @@ def split_piece(text: str):
     out = {}
     for i in range(1, len(parts), 2):
         out[parts[i]] = parts[i + 1]
+    # 译文末尾的分节线由页面排版负责，不留在正文里
+    if "译文" in out:
+        out["译文"] = re.sub(r"\s*\n-{3,}\s*$", "\n", out["译文"])
     return out
 
 
@@ -286,11 +300,14 @@ def build():
                 f'<div class="codex">{CODEX_NAME[pc["codex"]]} · 第 {pc["no"]} 篇</div>',
                 f'<h1>{html.escape(pc["name"])}</h1>']
         if parts.get("题解"):
-            body.append(f'<div class="summary">{md_to_html(parts["题解"])}</div>')
+            body.append('<div class="summary"><p class="block-label">题解</p>'
+                        + md_to_html(parts["题解"]) + '</div>')
         if parts.get("译文"):
-            body.append(f'<div class="verse">{md_to_html(parts["译文"])}</div>')
+            body.append('<div class="verse"><p class="block-label">译文</p>'
+                        + md_to_html(parts["译文"]) + '</div>')
         if parts.get("注释"):
-            body.append(f'<div class="notes">{md_to_html(parts["注释"])}</div>')
+            body.append('<div class="notes"><p class="block-label">注释</p>'
+                        + md_to_html(parts["注释"]) + '</div>')
         body.append(f'<nav class="pager">{pager(prev,"prev")}<a href="../index.html">目录</a>{pager(nxt,"next")}</nav>')
         body.append("</div>")
         (SITE / "texts" / f'{pc["stem"]}.html').write_text(
